@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-19T10:05";
+window.TODAY = "2026-12-19T19:50";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -3866,6 +3866,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-16T16:23",
+  "label": "Wed 16 Dec",
+  "cat": "research",
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "found 19 Dec",
+  "title": "Key-level count: 7.24m bitcoin exposed, moving only after the warning",
+  "text": "\"Do Bitcoin Holders Move Quantum-Exposed Coins?\" (Saurabh Kumar and Marisha Sahay, arXiv, submitted 16 December) counts exposure at key level under draft BIP 362, matching public keys rather than addresses: 7.24 million BTC — 35.96% of supply — sat behind exposed public keys on 30 November, up from 29% in January 2021, mostly in reused SegWit outputs exposed by other spends.\n\nAcross twelve pre-registered milestone tests in 2024–2026, no rise in moves to fresh keys survived multiple-testing correction; after the US advisory and the developers' statements the exposed stock fell 878,277 BTC to 6.36 million (31.59%) by 13 December, driven by large reused outputs, while 98.8% of legacy P2PK stayed unspent. Found in coverage 19 December.",
+  "src": {
+   "url": "https://arxiv.org/abs/2612.26891",
+   "name": "arXiv 2612.26891"
+  }
+ },
+ {
   "iso": "2026-12-16",
   "label": "Wed 16 Dec",
   "cat": "research",
@@ -4373,6 +4390,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://news.google.com/rss/search?q=%22Kaiyi+Zhang%22",
    "name": "Coverage: SCMP, New York Post, IBT"
+  }
+ },
+ {
+  "iso": "2026-12-19",
+  "label": "Sat 19 Dec",
+  "cat": "research",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "unaudited research code",
+  "title": "a16z crypto releases Binary Jolt, a hash-based proof system",
+  "text": "a16z crypto publishes Binary Jolt: a post-quantum proof system for 64-bit RISC-V programs, proving one instruction per cycle with the prover working over the binary field F2^128 and committing with WHIR — only a standard hash function, no elliptic curves or lattices — plus precompiles for 256-bit modular arithmetic, Keccak/SHA3 and binary-field multiplication.\n\nThe Lean 4 formal verification covers the circuit constraints but not the Rust verifier, the code is unaudited research code, and the README says not to use it to secure real value. The repo was created 17 December with its final push at 08:22 UTC on 19 December; press coverage ran from that morning.",
+  "src": {
+   "url": "https://github.com/a16z/binary-jolt",
+   "name": "a16z/binary-jolt on GitHub"
+  }
+ },
+ {
+  "iso": "2026-12-19",
+  "label": "Sat 19 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "single source for completion",
+  "title": "Canton's ML-DSA-65 signing reaches mainnet on schedule",
+  "text": "The institutional network carrying DTCC-participant activity activates ML-DSA-65 (FIPS 204) signing on mainnet on its scheduled 19 December date — the foundation blog of 8 December set the plan: nodes had to run Splice 0.10.6 (released 9 December), behind a 24-hour topology freeze from 18 December, after DevNet on 14 December and TestNet on 15 December.\n\nSigning-key switching stays optional, and no validator-switch count has been published. The only report that the activation went live is a single outlet (The Crypto Times, 18:48 GMT); Canton's 19 December press release and the foundation blog state the plan, not the completion.",
+  "src": {
+   "url": "https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade",
+   "name": "Canton Network press release (completion per The Crypto Times, single source)"
   }
  },
  {
