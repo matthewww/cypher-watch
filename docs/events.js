@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-19T19:50";
+window.TODAY = "2026-12-20T10:11";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4410,7 +4410,7 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
-  "iso": "2026-12-19",
+  "iso": "2026-12-19T14:43",
   "label": "Sat 19 Dec",
   "cat": "repos",
   "key": false,
@@ -4418,12 +4418,97 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "impact": 2,
   "future": false,
   "era": "Since 30 November 2026",
-  "flag": "single source for completion",
-  "title": "Canton's ML-DSA-65 signing reaches mainnet on schedule",
-  "text": "The institutional network carrying DTCC-participant activity activates ML-DSA-65 (FIPS 204) signing on mainnet on its scheduled 19 December date — the foundation blog of 8 December set the plan: nodes had to run Splice 0.10.6 (released 9 December), behind a 24-hour topology freeze from 18 December, after DevNet on 14 December and TestNet on 15 December.\n\nSigning-key switching stays optional, and no validator-switch count has been published. The only report that the activation went live is a single outlet (The Crypto Times, 18:48 GMT); Canton's 19 December press release and the foundation blog state the plan, not the completion.",
+  "flag": "confirmed live",
+  "title": "Canton's ML-DSA-65 signing is live on mainnet",
+  "text": "The institutional network carrying DTCC-participant activity activates ML-DSA-65 (FIPS 204) signing on mainnet on its scheduled 19 December date — Canton's own X post at 14:43 UTC: \"Post-quantum signing is now available for production use on Canton MainNet\", eleven days after the foundation's 8 December acceleration (nodes on Splice 0.10.6, a 24-hour topology freeze from 18 December, DevNet 14 December, TestNet 15 December). Super validators voted 13-0 to enable it, per governance tracker CCTools.\n\nThe catch: the new signatures work only in newly set-up ML-DSA-65 wallets and validators — key switching on existing wallets and validators waits until Q1 2027, and institutions must coordinate with custody and hardware providers. ML-DSA-87 and SLH-DSA, plus post-quantum encryption of private transaction data, are targeted for H1 2027.",
   "src": {
-   "url": "https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade",
-   "name": "Canton Network press release (completion per The Crypto Times, single source)"
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "name": "The Block (Canton on X; also The Defiant, Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-19T20:11",
+  "label": "Sat 19 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "proposal; k1 debate",
+  "title": "Hashstone: a third Bitcoin upgrade design keeps secp256k1 in the frame",
+  "text": "James O'Beirne (jamesob) posts \"Hashstone: Hashcover + P-521\" on Delving Bitcoin — P2MR outputs, SHRINCS signatures and secp521r1 Schnorr verification (66-byte keys, 131-byte signatures) — and, unlike sipa's Waystone, permits standalone secp256k1 in the new output type so future consensus participants cannot \"incidentally retire Bitcoin's original crypto system\".\n\nMatt Corallo calls the rely-on-hidden-keys premise \"snake oil\" — hardware wallets, multisig and watch-only wallets all share xpubs — while jonasschnelli warns wallets would default to k1 to save vBytes and wants it excluded from bc1z. A fourth variant, shafemtol's Stonehedge, keeps Waystone's tripwire but makes it spend-time-optional (20 December). Press covered the proposals from 20 December.",
+  "src": {
+   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
+   "name": "Delving Bitcoin (also The Defiant, Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-19T23:40",
+  "label": "Sat 19 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "primary unlocated",
+  "title": "Gemini ships Zcash post-quantum withdrawals and fresh change addresses",
+  "text": "Gemini co-founder Cameron Winklevoss announces that the exchange now supports withdrawals to Zcash's new post-quantum addresses — the Bonsai transparent addresses NU8 activated on 17 December — and is rolling out fresh change addresses on UTXO chains, bitcoin included, so change never returns to an address whose public key has already been exposed, with large balances to be spread across more addresses.\n\nUsers must move funds to the new addresses to benefit, and Zcash's shielded pools stay unprotected. Dated by first coverage (Crypto Briefing 23:40 GMT, TokenPost and Pluang the next morning); Gemini's own announcement post is not located. Tyler Winklevoss says Gemini is \"moving toward a post-quantum future\".",
+  "src": {
+   "url": "https://www.tokenpost.com/news/technology/79047",
+   "name": "TokenPost (also Crypto Briefing, Pluang)"
+  }
+ },
+ {
+  "iso": "2026-12-20T00:24",
+  "label": "Sun 20 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "draft ZIP",
+  "title": "Zcash drafts an emergency freeze for its shielded pools",
+  "text": "The zcash/zips repository merges draft ZIP 1540, \"Emergency Freeze of Shielded Pools\": a mechanism that would block deposits, withdrawals and transfers inside a frozen pool. No activation block height is chosen and the draft does not say who would have the authority to sign a freeze announcement; a companion draft ZIP 1582 (15 December) proposes \"closing\" the Sapling and Orchard pools to new note creation as a logical precursor.\n\nThese are the first concrete mechanisms for the shielded pools NU8 left without post-quantum protection on 17 December — a freeze or closure could precede a future post-quantum privacy pool — but neither is a migration plan yet.",
+  "src": {
+   "url": "https://github.com/zcash/zips/pull/1540",
+   "name": "zcash/zips PR #1540"
+  }
+ },
+ {
+  "iso": "2026-12-20T00:39",
+  "label": "Sun 20 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "public testnet; mainnet Feb 2027",
+  "title": "Solana opens Edgenet, a public testnet for post-quantum signing",
+  "text": "Solana's post-quantum signing work opens to everyone: developers can experiment on the Edgenet testnet with mixed classical and post-quantum signatures — ML-DSA-44 transaction signatures, per the Solana Foundation's details — and with enlarged 8 KB transactions, the size the heavier signatures need. Native mainnet support is targeted for February 2027.\n\nIt moves the work on from the private prototype clusters Anza had been testing since early December. The Defiant reported the public opening just after midnight GMT on 20 December, after AD HOC NEWS covered the Solana Foundation's ML-DSA-44 details on 19 December; Solana's own announcement is not located.",
+  "src": {
+   "url": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing",
+   "name": "The Defiant (also WEEX, AD HOC NEWS)"
+  }
+ },
+ {
+  "iso": "2026-12-20",
+  "label": "Sun 20 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "threat",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "Tornado Cash outflows reach $118m as users heed the curve warning",
+  "text": "Net outflows from Tornado Cash's Ethereum pools reach about $118 million, with roughly $369 million still locked in contracts that cannot be patched, after Ethereum Foundation researcher Justin Drake told users of the BN254-based protocol to exit \"very rapidly\".\n\nThe Defiant's running count has climbed from $44m to $51m to $118m as the warning spread — the on-chain footprint of the story's only curve-named warning.",
+  "src": {
+   "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
+   "name": "The Defiant (also TokenPost)"
   }
  },
  {
