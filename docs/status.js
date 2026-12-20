@@ -4,4 +4,4 @@
 // added: iso values of the events the last watch run added to the timeline — drives the
 // "Latest adds" filter on the page.
 window.STATUS = { findingsReleased: false, when: null, note: 'labs and the EF team still withhold the mathematics; no primary attack write-up exists',
-  added: ["2026-12-19T20:11", "2026-12-19T23:40", "2026-12-20T00:24", "2026-12-20T00:39", "2026-12-20"] };
+  added: [] };
