@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-20T20:06";
+window.TODAY = "2026-12-21T11:52";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4509,6 +4509,91 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
    "name": "The Defiant (also TokenPost)"
+  }
+ },
+ {
+  "iso": "2026-12-20",
+  "label": "Sun 20 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "testnet; mainnet via Q1 2027 proposal",
+  "title": "Hyperliquid runs SLH-DSA signatures on HyperCore testnet",
+  "text": "Hyperliquid Labs co-founder Jeff Yan announces that the order-book chain's HyperCore testnet accepts SLH-DSA-SHA2-128s (FIPS 205) signatures — 7,856 bytes each — with a second key attachable to an existing address; after registration both keys must sign every action, including removing the new key.\n\nMainnet signing stays unchanged; a technical proposal is planned for Q1 2027, followed by more testnets before mainnet, with HyperEVM and agent-account signing coming later. Announced 20 December; press from that morning.",
+  "src": {
+   "url": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
+   "name": "The Defiant (also CoinGape, Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-21T03:23",
+  "label": "Mon 21 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "opt-in; activation pending",
+  "title": "Aptos holders approve post-quantum signatures for mainnet",
+  "text": "Aptos governance proposal 208 (AIP-137) closes at 03:23 UTC with 309,913,791 APT in favour and none against, clearing the 300 million threshold by about 3%. Once executed, accounts can opt into SLH-DSA-SHA2-128s (FIPS 205) signatures at the same address — 7,856-byte signatures, no asset move — with mainnet activation still pending.\n\nThe scheme ran on devnet from 8 December and testnet from 9–10 December, and separate validator-signature upgrades are targeted for Q1 2027. The scheme was first proposed for Aptos by Aptos Labs' Alin Tomescu in December 2025.",
+  "src": {
+   "url": "https://crypto.news/aptos-approves-quantum-resistant-signatures-with-309-9-million-apt-votes/",
+   "name": "crypto.news (also Crypto Briefing, The Defiant)"
+  }
+ },
+ {
+  "iso": "2026-12-21T06:30",
+  "label": "Mon 21 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "testnet live; mainnet TBD",
+  "title": "Hooke hardfork goes live on BSC testnet with post-quantum precompiles",
+  "text": "The Hooke hardfork executes on the BSC Chapel testnet at about 06:30 UTC, on schedule, activating the CIRCL-backed precompiles merged on 17 December: ML-DSA-65 signature verification at 0x71 (9,000 gas) and SLH-DSA-SHA2-128s at 0x72 (30,000 gas), per BEP-736.\n\nCrypto Briefing reports mainnet next month, but BNB Chain's own roadmap was switched to \"TBD, no specific timeline\" on 18 December — treat the January talk as unconfirmed. Execution coverage is a single outlet so far.",
+  "src": {
+   "url": "https://cryptobriefing.com/hooke-hardfork-goes-live-on-bsc-testnet-with-post-quantum-verification/",
+   "name": "Crypto Briefing (design: bsc PR #3927)"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "no deadline",
+  "title": "Hong Kong's HKMA forms a Quantum Finance Expert Group",
+  "text": "The Hong Kong Monetary Authority establishes a Quantum Finance Expert Group of banks, academia, technology firms and public bodies, with three work streams: phased post-quantum adoption across institutions' systems, quantum key distribution pilots, and quantum computing applications in risk and portfolio work.\n\nIt also opens a free licence for its PQC Toolkit, built with HKUST, to banks, insurers, brokers and service providers — use, adaptation and redistribution allowed across the wider economy. No deadline is set; the group follows July's Quantum Preparedness Index.",
+  "src": {
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/",
+   "name": "HKMA press release"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "2031–2035 horizon",
+  "title": "UK government publishes its strategic approach to PQC migration",
+  "text": "The Government Cyber Unit in DCMS publishes the UK government's strategy for migrating to post-quantum cryptography, built on three pillars — Discover, Protect, Govern — with the NCSC as technical authority and PQC requirements to be built into the GovAssure assurance regime.\n\nSuppliers are told to plan for quantum-resistant upgrades within NCSC timelines, and departments to budget for migration in the next spending review. Dates referenced from the Government Cyber Action Plan: a PQC roadmap by April 2027, measurable progress by April 2029, full migration 2031–2035 by criticality. Found via techUK's distribution; the security.gov.uk page sits behind a bot check.",
+  "src": {
+   "url": "https://www.security.gov.uk/policy-and-guidance/pqc-migration/pqc-strategic-approach/",
+   "name": "security.gov.uk (distributed by techUK)"
   }
  },
  {
