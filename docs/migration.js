@@ -8,15 +8,14 @@
 // file breaks the page. Read it back after writing.
 window.MIGRATION = {
   // The date the newest share point covers, YYYY-MM-DD. The page's "Updated" stamp reads it.
-  updated: "2026-12-13",
-  // 17 December 2026 check: no new published quantification of the vulnerable
-  // share appeared — the "2 million BTC" headlines this day are CryptoQuant
-  // founder Ki Young Ju's worst-case commentary (echoing Standard Chartered's
-  // 12 December figure), not a new count, and stay out under the tracker's rules.
+  updated: "2026-12-20",
+  // 21 December 2026 check: Glassnode's quantum dashboard counts 5.61m BTC
+  // (27.9%) as of 20 December — a record 1.56m BTC fall in 30 days — added below.
 
   // What changed on this page, newest first. d: a date label; t: one or two
   // sentences; u and n: an optional link and the name it reads as.
   log: [
+    { d: "21 December 2026", t: "Glassnode's quantum dashboard counts 5.61 million BTC — 27.9% of supply — behind exposed public keys as of 20 December: a record 1.56 million BTC fall in 30 days from about 7.17 million on 20 November, the first count below 30%, driven by the exchange sweeps (Binance's 506,400 BTC tranches, Upbit's move). The same day Coinbase says 92% of its cold-stored bitcoin now uses single-use keys with 8% left before its 19 January 2027 deadline, and BitGo publishes a roadmap putting 87% of custodied bitcoin at reduced quantum risk with 100% coverage targeted by Q1 2027.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "19 December 2026", t: "A new key-level quantification enters the share series: arXiv 2612.26891 (Kumar & Sahay, submitted 16 December, found in coverage 19 December) counts exposure under draft BIP 362 by matching public keys rather than addresses — 7.24 million BTC (35.96%) on 30 November, falling 878,277 BTC to 6.36 million (31.59%) by 13 December, independently matching Glassnode's and CryptoQuant's 31.6% of 12–13 December. Both of its points are added below; 98.8% of legacy P2PK had not moved.", u: "https://arxiv.org/abs/2612.26891", n: "arXiv 2612.26891" },
     { d: "18 December 2026", t: "Galaxy Research (Alex Thorn) names and sizes six migrations out of quantum-vulnerable addresses since late October: Coinbase 785,000 BTC, Binance 526,000, Upbit 201,000, River 32,000, Boerse Stuttgart Digital 27,000 and an early miner (\"the OG Miner\", owner unconfirmed) 20,000 — about 7.9% of supply, five confirmed by the businesses themselves. Because every self-transfer resets coin age and cost basis, recorded long-term-holder supply fell 1.48m BTC since 30 November but only 0.70m migration-adjusted — 789,000 BTC of old coins now sit misclassified as short-term supply. Three new movers enter the sweeps list below; the Galaxy counts for Coinbase, Binance and Upbit sit alongside the earlier per-move figures (CryptoQuant's 506,400 BTC across Binance's two tranches, for instance) as estimates over slightly different windows.", u: "https://www.galaxy.com/insights/research/bitcoin-migrations-distort-onchain-metrics/", n: "Galaxy Research" },
     { d: "16 December 2026", t: "BiT Global completes the WBTC reserve migration: more than 115,000 BTC (~$5.59bn) moved into fresh addresses whose public keys have never appeared on-chain, on BitGo's wallet infrastructure with a \"Quantum Risk Score\" tool, backing staying above 100%. The full reserve, after the first 3,132 BTC tranche of 12 December; completion announced in a Business Wire release, with coverage of the move from 14 December.", u: "https://www.tradingview.com/news/cryptobriefing:db2e53a9e094b:0-bit-global-moves-over-115-000-wbtc-reserve-bitcoin-to-new-addresses-using-bitgo-quantum-risk-tools/", n: "Crypto Briefing (BitGo/BiT Global announcement)" },
@@ -42,7 +41,8 @@ window.MIGRATION = {
     { iso: "2026-12-11", pct: 33, btc: 6.84, who: "Glassnode", u: "https://cryptobriefing.com/upbit-quantum-exposed-bitcoin-593000-btc-drop/", n: "Glassnode on X, via Crypto Briefing", note: "about 6.84 million BTC after the Upbit sweep; Chainalysis puts the same week at 35.9% to 33%" },
     { iso: "2026-12-12", pct: 31.6, btc: 6.36, who: "Glassnode", u: "https://www.cryptopolitan.com/bitcoin-quantum-exposed-supply-falls/", n: "Glassnode, via Cryptopolitan", note: "about 910,000 BTC left exposed addresses between 3 and 12 December, from 7.27 million — below the level of a year earlier; Chainalysis puts it at 33% through 10 December by its own method" },
     { iso: "2026-12-13", pct: 31.6, btc: 6.35, who: "CryptoQuant", u: "https://www.tokenpost.com/news/technology/76289", n: "CryptoQuant insight, via TokenPost", note: "published 15 December; matches Glassnode's 31.6% of a day earlier, and counts a 7.27 million BTC (36.1%) peak on 3 December and 7.23 million at end-November" },
-    { iso: "2026-12-13", pct: 31.59, btc: 6.36, who: "Kumar & Sahay (arXiv 2612.26891)", u: "https://arxiv.org/abs/2612.26891", n: "arXiv 2612.26891", note: "the same 13 December as CryptoQuant's 31.6%, counted independently at key level under draft BIP 362 — the paper says its count matches an independent key-level count within 0.009%" }
+    { iso: "2026-12-13", pct: 31.59, btc: 6.36, who: "Kumar & Sahay (arXiv 2612.26891)", u: "https://arxiv.org/abs/2612.26891", n: "arXiv 2612.26891", note: "the same 13 December as CryptoQuant's 31.6%, counted independently at key level under draft BIP 362 — the paper says its count matches an independent key-level count within 0.009%" },
+    { iso: "2026-12-20", pct: 27.9, btc: 5.61, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found in coverage 21 December; the largest 30-day fall on record, −1.56 million BTC from about 7.17 million on 20 November; 43% of what remains sits in wallets over 1,000 BTC and Satoshi-era coins are 20% of the exposed stock" }
   ],
 
   // Full-week quantifications, oldest first, one row per report. end: the date
@@ -152,6 +152,22 @@ window.MIGRATION = {
       t: "of early-miner bitcoin moved out of quantum-vulnerable addresses since late October, per Galaxy Research's 18 December count — the one mover of the six Galaxy did not confirm with the owner, so the attribution is Galaxy's trace only.",
       u: "https://www.galaxy.com/insights/research/bitcoin-migrations-distort-onchain-metrics/",
       n: "Galaxy Research"
+    },
+    {
+      iso: "2026-12-21",
+      who: "Coinbase",
+      amount: null,
+      t: "says 92% of its cold-stored bitcoin now uses single-use keys — every cold wallet migrated — with the remaining 8% due by its 19 January 2027 deadline; no BTC amount stated and U.Today's \"~$250bn\" figure is unverified, so the absolute count stays open.",
+      u: "https://www.newsbtc.com/news/coinbase-says-92-of-the-bitcoin-it-holds-is-now-quantum-resistant/",
+      n: "NewsBTC (also Crypto Briefing, TokenPost, Coin Edition, U.Today)"
+    },
+    {
+      iso: "2026-12-21",
+      who: "BitGo",
+      amount: null,
+      t: "publishes a post-quantum security roadmap stating 87% of the bitcoin it custodies already sits in structures with reduced quantum risk — addresses whose keys have not been exposed — with 100% coverage targeted by Q1 2027 and post-quantum signing readiness by Q2 2027.",
+      u: "https://www.cryptotimes.io/bitgo-reports-87-of-custodial-bitcoin-now-has-reduced-quantum-risk/",
+      n: "The Crypto Times (also Business Wire, Bitcoin Magazine, Crypto News)"
     }
   ]
 };

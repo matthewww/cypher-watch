@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-21T11:52";
+window.TODAY = "2026-12-21T23:03";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4529,6 +4529,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-17",
+  "label": "Thu 17 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "mainnet live; unaudited",
+  "title": "Starknet's Bramble wallet puts PQ account upgrades live on mainnet",
+  "text": "Bramble, a self-custodial wallet run by the Starknet Foundation, lets an existing account switch its signature verification in one transaction without moving funds: SLH-DSA hybrid, where the old key keeps working but every transaction also needs a post-quantum signature, or Falcon-512, which replaces it outright. The feature has been live on mainnet since 17 December, highlighted by Starknet on X on 21 December.\n\nIt is unaudited and experimental, and enabling it is irreversible; the bridge and data availability still depend on Ethereum's cryptography. Found in coverage on 21 December.",
+  "src": {
+   "url": "https://crypto.news/starknet-bramble-wallet-quantum-account-upgrades/",
+   "name": "crypto.news"
+  }
+ },
+ {
   "iso": "2026-12-21T03:23",
   "label": "Mon 21 Dec",
   "cat": "repos",
@@ -4594,6 +4611,108 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://www.security.gov.uk/policy-and-guidance/pqc-migration/pqc-strategic-approach/",
    "name": "security.gov.uk (distributed by techUK)"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "record 30-day fall; data as of 20 Dec",
+  "title": "Exposed bitcoin supply falls below 30% for the first time",
+  "text": "Glassnode's quantum dashboard counts 5.61 million BTC — 27.9% of supply — behind exposed public keys as of 20 December, a record 1.56 million BTC fall in 30 days from about 7.17 million on 20 November, driven by the Binance, Upbit and other custodian sweeps. A year ago the figure was 6.76 million (33.9%).\n\nOf what remains, 3.75 million BTC sits behind reused addresses (1.63 million on exchanges) and 1.86 million in outputs that show keys by design — 1.70 million in old P2PK, including Satoshi's ~1.1 million, now 20% of the exposed stock. Wallets over 1,000 BTC hold 2.43 million BTC, 43% of the total. Found in coverage on 21 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard (also Blockonomi, CoinDesk)"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "8% left; primary unlocated",
+  "title": "Coinbase says 92% of its cold-stored bitcoin is quantum-resistant",
+  "text": "Coinbase says 92% of the bitcoin in its cold wallets now uses single-use keys, executing the 10 December plan that set 19 January 2027 as the deadline for quantum-resistant custody; the remaining 8% is due by that date. One outlet reports about $250 billion shielded, a figure that could not be verified.\n\nSingle-use, key-hiding addresses protect coins until they are spent and keys revealed. The statement is a press cluster — NewsBTC, Crypto Briefing, TokenPost, Coin Edition, The Crypto Times and U.Today — with Coinbase's own post not located.",
+  "src": {
+   "url": "https://www.newsbtc.com/news/coinbase-says-92-of-the-bitcoin-it-holds-is-now-quantum-resistant/",
+   "name": "NewsBTC (also Crypto Briefing, TokenPost)"
+  }
+ },
+ {
+  "iso": "2026-12-21T13:01",
+  "label": "Mon 21 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "87% done; 100% by Q1 2027",
+  "title": "BitGo: 87% of custodied bitcoin at reduced quantum risk, 100% by Q1",
+  "text": "The custodian behind BiT Global's WBTC infrastructure publishes a post-quantum security roadmap: 87% of the bitcoin it custodies already sits in structures with reduced quantum risk, 100% coverage of custodied bitcoin is targeted by Q1 2027, and post-quantum signing readiness by Q2 2027.\n\nDated by the Business Wire release at 13:01 GMT, carried by Bitcoin Magazine, Crypto News and TokenPost; the release itself sits behind a bot check.",
+  "src": {
+   "url": "https://www.cryptotimes.io/bitgo-reports-87-of-custodial-bitcoin-now-has-reduced-quantum-risk/",
+   "name": "The Crypto Times (also Business Wire, Bitcoin Magazine)"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "mitigations by end-2027",
+  "title": "Meta accelerates its post-quantum migration to end-2027",
+  "text": "Meta's engineering blog sets mitigations for its critical systems and products by the end of 2027 and expands attention from encryption to authentication — certificates, credentials, signatures. WhatsApp's transport to its servers already uses hybrid PQC, and a hybrid rollout has begun inside WhatsApp's end-to-end encryption, starting with one-to-one messages on mobile and web, with more surfaces in the first half of 2027.\n\nNew internal keys default to a reviewed hybrid, a daily scan flags new RSA/ECC use, and systems that cannot yet adopt hybrids move from P-256 to P-384 as an interim step. It cites the labs' progress and CIRG's finding that the reported quantum attack is impractical at current parameters.",
+  "src": {
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "name": "Meta Engineering blog"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "paper open for review",
+  "title": "Fireblocks publishes Duet, an ML-DSA MPC signing protocol for custody",
+  "text": "Fireblocks' research team publishes Duet: a protocol where a fixed co-signer and any one of a user's devices jointly produce ML-DSA (FIPS 204, ML-DSA-44 parameters) signatures, with no single party ever holding a full key. Devices can be added, rotated or revoked — erasing one value — without moving funds, and deposit addresses can be derived publicly as in BIP32.\n\nThe paper and the scripts computing its parameters are open on GitHub (repo created 17 December) for review; it is a published protocol, not yet a shipped product.",
+  "src": {
+   "url": "https://www.fireblocks.com/blog/duet-post-quantum-ml-dsa-mpc-signing",
+   "name": "Fireblocks blog (repo: fireblocks-labs/Duet)"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "refiled after closure",
+  "title": "MSE-1 migration-safety envelope refiled as PR #2434",
+  "text": "The author of the Post-Quantum Migration Safety Envelope refiles the draft as bitcoin/bips PR #2434, reopening it after the 15 December procedural closure of #2423, this time in BIP 3 format with the bitcoindev mailing-list thread published. Still algorithm-agnostic, no consensus change requested.\n\nOf the community post-quantum BIP drafts only SHRINCS (BIP 363) has a number; MSE-1 is again under review alongside it. Found by this watch on 21 December.",
+  "src": {
+   "url": "https://github.com/bitcoin/bips/pull/2434",
+   "name": "bitcoin/bips PR #2434"
   }
  },
  {
