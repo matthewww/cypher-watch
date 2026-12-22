@@ -3,5 +3,5 @@
 // published; when: the release date or null; note: one short clause.
 // added: iso values of the events the last watch run added to the timeline — drives the
 // "Latest adds" filter on the page.
-window.STATUS = { findingsReleased: false, when: null, note: 'labs and the EF team still withhold the mathematics; no primary attack write-up exists',
-  added: ['2026-12-21T15:22', '2026-12-21', '2026-12-22', '2026-12-22T05:56', '2026-12-22'] };
+window.STATUS = { findingsReleased: false, when: null, note: 'Anthropic released 223 Claude-authored working notes; the elliptic-curve attack mathematics remain unpublished',
+  added: ['2026-12-22T18:49', '2026-12-22T18:49', '2026-12-22', '2026-12-22'] };

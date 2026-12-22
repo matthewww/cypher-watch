@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-22T11:39";
+window.TODAY = "2026-12-22T21:29";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4798,6 +4798,74 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://quantumzeitgeist.com/post-quantum-cold-wallet-digital-mexc/",
    "name": "Quantum Zeitgeist (also TradingView, Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Tue 22 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "no deadline; no funding figure",
+  "title": "Bitmine convenes an Ethereum post-quantum custodian alliance",
+  "text": "Bitmine Immersion — the Tom Lee treasury company that reached 5% of Ethereum's supply — unveils a post-quantum institutional alliance for Ethereum, with Coinbase, BNY Mellon and Kraken reported among members, aimed at helping custodians prepare quantum-resistant validator keys. Bitmine gave no migration deadline and no funding figure.\n\nDated by press coverage of 22 December (The Defiant, Seeking Alpha, CoinMarketCap, unchainedcrypto and others); the underlying release was not located from this check.",
+  "src": {
+   "url": "https://www.thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
+   "name": "The Defiant (also Seeking Alpha, CoinMarketCap)"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Tue 22 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "+25% intraday",
+  "title": "Zcash surges about 25% on Anthropic's research notes",
+  "text": "ZEC jumps from about $600 to as high as $750 intraday — roughly 25%, and +22% over 24 hours by 21:29 UTC — after Anthropic's cryptography notes call Zcash's deployed cryptography \"perhaps the most sophisticated cryptography ever deployed\". Bitcoin gains a smaller ~5% to about $47,500, below the watch's story-tied 10% bar.\n\nThe Zcash note studies how the Tachyon successor protocol could be rebuilt from hashes and lattices, and is explicitly \"not a proposal for Zcash\": most of its twelve ledger designs rest on an unproven recursion assumption, and no design carries an end-to-end quantum-security proof. Dated by The Block at 21:28 GMT; BeInCrypto recorded +17% earlier in the day.",
+  "src": {
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+   "name": "The Block (also BeInCrypto)"
+  }
+ },
+ {
+  "iso": "2026-12-22T18:49",
+  "label": "Tue 22 Dec",
+  "cat": "research",
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "working notes; no attack maths",
+  "title": "Anthropic publishes 223 cryptography research notes by Claude",
+  "text": "Anthropic publicly releases anthropics/crypto-notes: 223 directories of cryptography and mathematics notes, mostly authored \"By Claude\", MIT/CC0-licensed and partly Lean-formalised, in a single \"Initial release\" commit at 18:49 UTC (repo created 3 December, pushed 19:17 UTC). Press counts it as the labs' first bulk technical disclosure since the December warning.\n\nThe README frames them as \"rough notes and working ideas\"; coverage reports claimed progress on decades-old complexity-theory open problems. No note covers the elliptic-curve attack behind the warning — all 223 titles checked — so the attack's mathematics remain unpublished.",
+  "src": {
+   "url": "https://github.com/anthropics/crypto-notes",
+   "name": "anthropics/crypto-notes"
+  }
+ },
+ {
+  "iso": "2026-12-22T18:49",
+  "label": "Tue 22 Dec",
+  "cat": "research",
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "independent review of the design",
+  "title": "Claude's notes stress-test Bitcoin's proposed PQ upgrade",
+  "text": "Note 000011 of the same release reviews the nine developers' Bitcoin cryptography-upgrade design as a constructive audit, with pointed findings: with hybrid leaves permanent the tripwire is \"in effect optional\", because nodes cannot distinguish a published hybrid secret from a leaked one; backup leaves are attackable from day one, if host software slips its own key past a hardware wallet's daily-leaf check; and block capacity falls from ~4,700 Taproot payments to ~3,400 via ECC leaves and ~300 via stateless backups.\n\nIt contributes 156 SHRINCS test vectors, Lean proofs, a proof of a 2019 SPHINCS+ second-preimage conjecture, adopts conduition's pruning-key fix, and concludes hash-based signatures are the better fit for rarely-signing keys.",
+  "src": {
+   "url": "https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000011-bitcoin-upgrade/README.md",
+   "name": "crypto-notes note 000011"
   }
  },
  {
