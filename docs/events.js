@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-21T23:03";
+window.TODAY = "2026-12-22T11:39";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4554,9 +4554,9 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "impact": 2,
   "future": false,
   "era": "Since 30 November 2026",
-  "flag": "opt-in; activation pending",
+  "flag": "opt-in; activated same day",
   "title": "Aptos holders approve post-quantum signatures for mainnet",
-  "text": "Aptos governance proposal 208 (AIP-137) closes at 03:23 UTC with 309,913,791 APT in favour and none against, clearing the 300 million threshold by about 3%. Once executed, accounts can opt into SLH-DSA-SHA2-128s (FIPS 205) signatures at the same address — 7,856-byte signatures, no asset move — with mainnet activation still pending.\n\nThe scheme ran on devnet from 8 December and testnet from 9–10 December, and separate validator-signature upgrades are targeted for Q1 2027. The scheme was first proposed for Aptos by Aptos Labs' Alin Tomescu in December 2025.",
+  "text": "Aptos governance proposal 208 (AIP-137) closes at 03:23 UTC with 309,913,791 APT in favour and none against, clearing the 300 million threshold by about 3%. Once executed, accounts can opt into SLH-DSA-SHA2-128s (FIPS 205) signatures at the same address — 7,856-byte signatures, no asset move — with mainnet activation executed later the same day, at 15:22:44 UTC.\n\nThe scheme ran on devnet from 8 December and testnet from 9–10 December, and separate validator-signature upgrades are targeted for Q1 2027. The scheme was first proposed for Aptos by Aptos Labs' Alin Tomescu in December 2025.",
   "src": {
    "url": "https://crypto.news/aptos-approves-quantum-resistant-signatures-with-309-9-million-apt-votes/",
    "name": "crypto.news (also Crypto Briefing, The Defiant)"
@@ -4713,6 +4713,91 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://github.com/bitcoin/bips/pull/2434",
    "name": "bitcoin/bips PR #2434"
+  }
+ },
+ {
+  "iso": "2026-12-21T15:22",
+  "label": "Mon 21 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "opt-in; mainnet live",
+  "title": "Aptos turns on SLH-DSA signatures on mainnet",
+  "text": "Aptos governance proposal 208 (AIP-137) executes on mainnet at 15:22:44 UTC — transaction 8596848853, effective at epoch 18442 — letting accounts opt into SLH-DSA-SHA2-128s (FIPS 205) signatures while keeping their address, funds and recovery phrase. Each signature runs 7,856 bytes, about 82 times a compact Ed25519 key-plus-signature.\n\nAdoption is optional and the TypeScript SDK is ready, but CLI, indexer and documentation support still lag, and a Trezor Model T reportedly needs 75 seconds to produce one signature. Found by this watch on 22 December — the execution happened before the previous evening's check but surfaced only in the next sweep.",
+  "src": {
+   "url": "https://crypto-economy.com/aptos-launches-post-quantum-signatures-on-mainnet/",
+   "name": "Crypto Economy (also CoinMarketCap, The Defiant)"
+  }
+ },
+ {
+  "iso": "2026-12-21",
+  "label": "Mon 21 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "algorithm and timing reopened",
+  "title": "ICANN rethinks the DNS root zone's signing algorithm",
+  "text": "In a blog post by Kim Davies and Matt Larson, ICANN says its planning for the first root-zone signing algorithm change since DNSSEC's 2010 debut — a move to ECDSA P-256 — 'would not address the threat posed by quantum computing', and that it is reassessing both the choice of algorithm and the timing of the transition.\n\nPost-quantum signatures and keys are far larger than today's, straining DNS response-size limits, and no alternative algorithm or timetable is named; ICANN is studying how to shorten safe algorithm changes, drawing on October's root-zone KSK rollover. Found in coverage on 22 December.",
+  "src": {
+   "url": "https://www.icann.org/en/blogs/details/quantum-computing-and-dnssec-icanns-approach-to-the-road-ahead-21-12-2026-en",
+   "name": "ICANN blog (also CircleID)"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Tue 22 Dec",
+  "cat": "research",
+  "key": false,
+  "sentiment": "threat",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "theoretical; paper link unlocated",
+  "title": "Anthropic publishes Claude-written attack research on SQIsign",
+  "text": "Anthropic publishes research largely produced by Claude, which did the main research and writing with light human guidance: a theoretical quantum algorithm for the supersingular endomorphism ring problem — the security foundation of SQIsign, a NIST third-round post-quantum signature candidate — with key-recovery cost estimates across three SQIsign parameter sets.\n\nThe estimates rest on a mathematical assumption, need more qubits than the comparison algorithm, and say nothing about today's quantum hardware; SQIsign is not a deployed standard. The paper's venue and link could not be located from this check — dated by first press (Crypto Briefing 09:01 GMT, TokenPost 11:01 GMT).",
+  "src": {
+   "url": "https://tokenpost.com/news/technology/80314",
+   "name": "TokenPost (also Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-22T05:56",
+  "label": "Tue 22 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "design proposal; spec + code + Lean",
+  "title": "Lightning Labs' CTO drafts a post-quantum BOLT 8",
+  "text": "Roasbeef posts \"Hybrid Post-Quantum BOLT 8\" on Delving Bitcoin, the third post in his series after onion routing and channels: the PQ Noise framework's ML-KEM-768 + P-521 hybrid handshake, adopted \"entirely as drafted\", as a drop-in replacement for Lightning's transport encryption, with hybrid public keys (~1.2 KB) replaced by hashed transport IDs to stay shareable.\n\nHandshakes grow from 166 bytes to about 7.3 KB and gain a fourth act. Backed by a draft specification, a Go implementation matching lnd's brontide machine, and a Lean formalisation; open questions cover the hash choice, negotiation and the right ML-KEM security level.",
+  "src": {
+   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921",
+   "name": "Delving Bitcoin (also Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Tue 22 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "phase 1 by end-March 2027",
+  "title": "MEXC sets a dated plan to move cold wallets off quantum risk",
+  "text": "The exchange announces a post-quantum security initiative: a dedicated task force and budget, a completed risk review covering major blockchains, wallet addresses and key management, and the first phase of moving cold wallets to stronger security finished by the end of March 2027, with warm wallets to follow gradually.\n\nNo algorithms or spending figures are named, and hot wallets — the hardest to change — have no date. Dated by press (TradingView, Quantum Zeitgeist and Crypto Briefing all 22 December); the press release sits at blog.mexc.com.",
+  "src": {
+   "url": "https://quantumzeitgeist.com/post-quantum-cold-wallet-digital-mexc/",
+   "name": "Quantum Zeitgeist (also TradingView, Crypto Briefing)"
   }
  },
  {
