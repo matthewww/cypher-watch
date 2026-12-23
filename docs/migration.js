@@ -8,13 +8,15 @@
 // file breaks the page. Read it back after writing.
 window.MIGRATION = {
   // The date the newest share point covers, YYYY-MM-DD. The page's "Updated" stamp reads it.
-  updated: "2026-12-20",
-  // 21 December 2026 check: Glassnode's quantum dashboard counts 5.61m BTC
-  // (27.9%) as of 20 December — a record 1.56m BTC fall in 30 days — added below.
+  updated: "2026-12-22",
+  // 23 December 2026 check: Glassnode's dashboard shows 5.59m BTC (27.7%) as of
+  // 22 December — a record 1.61m BTC 30-day fall — added below, and Robinhood's
+  // reported Q1 2027 plan enters the sweeps list.
 
   // What changed on this page, newest first. d: a date label; t: one or two
   // sentences; u and n: an optional link and the name it reads as.
   log: [
+    { d: "23 December 2026", t: "Glassnode's quantum dashboard counts 5.59 million BTC — 27.7% of supply — behind exposed public keys as of 22 December: a record 1.61 million BTC fall in 30 days, the second record fall in two days' data after 20 December's −1.56 million. The same check adds Robinhood's reported plan to move customer crypto to quantum-resistant addresses by end-Q1 2027 (The Block-sourced, no primary) to the sweeps list.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "21 December 2026", t: "Glassnode's quantum dashboard counts 5.61 million BTC — 27.9% of supply — behind exposed public keys as of 20 December: a record 1.56 million BTC fall in 30 days from about 7.17 million on 20 November, the first count below 30%, driven by the exchange sweeps (Binance's 506,400 BTC tranches, Upbit's move). The same day Coinbase says 92% of its cold-stored bitcoin now uses single-use keys with 8% left before its 19 January 2027 deadline, and BitGo publishes a roadmap putting 87% of custodied bitcoin at reduced quantum risk with 100% coverage targeted by Q1 2027.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "19 December 2026", t: "A new key-level quantification enters the share series: arXiv 2612.26891 (Kumar & Sahay, submitted 16 December, found in coverage 19 December) counts exposure under draft BIP 362 by matching public keys rather than addresses — 7.24 million BTC (35.96%) on 30 November, falling 878,277 BTC to 6.36 million (31.59%) by 13 December, independently matching Glassnode's and CryptoQuant's 31.6% of 12–13 December. Both of its points are added below; 98.8% of legacy P2PK had not moved.", u: "https://arxiv.org/abs/2612.26891", n: "arXiv 2612.26891" },
     { d: "18 December 2026", t: "Galaxy Research (Alex Thorn) names and sizes six migrations out of quantum-vulnerable addresses since late October: Coinbase 785,000 BTC, Binance 526,000, Upbit 201,000, River 32,000, Boerse Stuttgart Digital 27,000 and an early miner (\"the OG Miner\", owner unconfirmed) 20,000 — about 7.9% of supply, five confirmed by the businesses themselves. Because every self-transfer resets coin age and cost basis, recorded long-term-holder supply fell 1.48m BTC since 30 November but only 0.70m migration-adjusted — 789,000 BTC of old coins now sit misclassified as short-term supply. Three new movers enter the sweeps list below; the Galaxy counts for Coinbase, Binance and Upbit sit alongside the earlier per-move figures (CryptoQuant's 506,400 BTC across Binance's two tranches, for instance) as estimates over slightly different windows.", u: "https://www.galaxy.com/insights/research/bitcoin-migrations-distort-onchain-metrics/", n: "Galaxy Research" },
@@ -42,7 +44,8 @@ window.MIGRATION = {
     { iso: "2026-12-12", pct: 31.6, btc: 6.36, who: "Glassnode", u: "https://www.cryptopolitan.com/bitcoin-quantum-exposed-supply-falls/", n: "Glassnode, via Cryptopolitan", note: "about 910,000 BTC left exposed addresses between 3 and 12 December, from 7.27 million — below the level of a year earlier; Chainalysis puts it at 33% through 10 December by its own method" },
     { iso: "2026-12-13", pct: 31.6, btc: 6.35, who: "CryptoQuant", u: "https://www.tokenpost.com/news/technology/76289", n: "CryptoQuant insight, via TokenPost", note: "published 15 December; matches Glassnode's 31.6% of a day earlier, and counts a 7.27 million BTC (36.1%) peak on 3 December and 7.23 million at end-November" },
     { iso: "2026-12-13", pct: 31.59, btc: 6.36, who: "Kumar & Sahay (arXiv 2612.26891)", u: "https://arxiv.org/abs/2612.26891", n: "arXiv 2612.26891", note: "the same 13 December as CryptoQuant's 31.6%, counted independently at key level under draft BIP 362 — the paper says its count matches an independent key-level count within 0.009%" },
-    { iso: "2026-12-20", pct: 27.9, btc: 5.61, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found in coverage 21 December; the largest 30-day fall on record, −1.56 million BTC from about 7.17 million on 20 November; 43% of what remains sits in wallets over 1,000 BTC and Satoshi-era coins are 20% of the exposed stock" }
+    { iso: "2026-12-20", pct: 27.9, btc: 5.61, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found in coverage 21 December; the largest 30-day fall on record, −1.56 million BTC from about 7.17 million on 20 November; 43% of what remains sits in wallets over 1,000 BTC and Satoshi-era coins are 20% of the exposed stock" },
+    { iso: "2026-12-22", pct: 27.7, btc: 5.59, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 23 December; a record −1.61 million BTC 30-day fall, the second record fall in two days' data after 20 December's −1.56 million" }
   ],
 
   // Full-week quantifications, oldest first, one row per report. end: the date
@@ -168,6 +171,14 @@ window.MIGRATION = {
       t: "publishes a post-quantum security roadmap stating 87% of the bitcoin it custodies already sits in structures with reduced quantum risk — addresses whose keys have not been exposed — with 100% coverage targeted by Q1 2027 and post-quantum signing readiness by Q2 2027.",
       u: "https://www.cryptotimes.io/bitgo-reports-87-of-custodial-bitcoin-now-has-reduced-quantum-risk/",
       n: "The Crypto Times (also Business Wire, Bitcoin Magazine, Crypto News)"
+    },
+    {
+      iso: "2026-12-22",
+      who: "Robinhood",
+      amount: null,
+      t: "reportedly plans to move customer crypto — bitcoin and ether named — to fresh addresses that keep public keys hidden until first spend by end-Q1 2027, with all crypto assets on the platform quantum-resistant by the end of 2027, that part dependent on protocol upgrades the company does not control; no BTC amount stated. The report is sourced to The Block (first press Crypto Briefing 22 Dec 18:53 GMT) and no Robinhood statement has been located.",
+      u: "https://cryptobriefing.com/robinhood-quantum-resistant-addresses-2027/",
+      n: "Crypto Briefing (The Block-sourced; also WEEX, CoinGabbar, Cryptonews.net)"
     }
   ]
 };

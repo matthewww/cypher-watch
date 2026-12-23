@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-22T21:29";
+window.TODAY = "2026-12-23T11:30";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4866,6 +4866,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://raw.githubusercontent.com/anthropics/crypto-notes/main/notes/000011-bitcoin-upgrade/README.md",
    "name": "crypto-notes note 000011"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Tue 22 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "Q1 2027 target; The Block-sourced",
+  "title": "Robinhood plans quantum-resistant addresses for customer crypto by Q1 2027",
+  "text": "Robinhood reportedly plans to move customer crypto — bitcoin and ether named — to fresh addresses that keep public keys hidden until first spend by the end of Q1 2027, with all crypto assets on the platform quantum-resistant by the end of 2027, the second part dependent on protocol upgrades the company does not control. Robinhood Chain, its Ethereum layer 2, would pick up post-quantum features as Ethereum and Arbitrum do.\n\nThe report is sourced to The Block and no Robinhood statement or filing has been located; first press was Crypto Briefing at 18:53 GMT on 22 December, with re-reports through 23 December.",
+  "src": {
+   "url": "https://cryptobriefing.com/robinhood-quantum-resistant-addresses-2027/",
+   "name": "Crypto Briefing (The Block-sourced)"
+  }
+ },
+ {
+  "iso": "2026-12-22",
+  "label": "Tue 22 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "record 30-day fall; data as of 22 Dec",
+  "title": "Exposed supply down to 5.59 million BTC, 27.7%",
+  "text": "Glassnode's quantum dashboard counts 5.59 million BTC — 27.7% of supply — behind exposed public keys as of 22 December, a record 1.61 million BTC fall in 30 days and the second record fall in two days' data, after 20 December's 5.61 million (27.9%). A year earlier the count stood at 6.76 million BTC, 33.9%.\n\nOf what remains, 3.72 million sits behind reused addresses (1.61 million on exchanges) and 1.86 million in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK; wallets over 1,000 BTC hold 2.41 million, 43%. Found by this watch on 23 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard"
   }
  },
  {
