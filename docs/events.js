@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-23T11:30";
+window.TODAY = "2026-12-23T21:21";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4903,6 +4903,74 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-22T14:00",
+  "label": "Tue 22 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "in principle; interim pending LeanVM",
+  "title": "Ethereum selects PQ Orbit to headline the Izar upgrade",
+  "text": "On the All Core Devs Consensus call of 22 December (ACDC #194), Ethereum's developers agree in principle: \"EIP-8558: SFI as the Izar headliner, establishing PQ Orbit as the interim consensus approach pending LeanVM.\" The post-quantum consensus design gets an 8,192 ETH max effective balance — Potuz argued 16,000 would let attackers reorg the chain daily — a core committee of about 7,000 seats with orbit-sampled proposals and paper attestations, beacon blocks near 1.5 MB, and a two-fork transition in which a mini-fork about 1,000 epochs (~4 days) before Izar stops PQ registration processing.\n\nGossipsub stays as the baseline, with no mandatory P2P changes in the first rollout; trade-offs acknowledged include lower economic finality and higher reward variance for small stakers. Several teams call Q1 2027 unrealistic, with late April or early May 2027 more realistic, and ETH Labs is tasked with a concrete rollout timeline.",
+  "src": {
+   "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-22-2026/30736",
+   "name": "Ethereum Magicians, ACDC #194 notes (agenda: ethereum/pm #2346)"
+  }
+ },
+ {
+  "iso": "2026-12-22T17:40",
+  "label": "Tue 22 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "draft PR; reference implementation",
+  "title": "BIP 77 gains an optional post-quantum encryption layer",
+  "text": "DanGould opens bitcoin/bips PR #2437, adding optional post-quantum encryption to BIP 77 (Payjoin v2): ML-KEM-768 nested inside the existing secp256k1-based HPKE, motivated by harvest-now-decrypt-later — someone recording payjoin traffic today and breaking secp256k1 later could recover the exchanged PSBTs. A PQ URI fragment signals support, and all end-to-end messages are padded to 7,680 bytes so a directory cannot distinguish PQ sessions by length.\n\nA reference implementation ships in payjoin (rust) 1.4.0 with byte-identical test vectors, independently reproduced from the spec by a reviewer; jonatack left eight substantive review points and there are no approvals yet — the PR remains a draft. Opened 22 December, found by this watch on 23 December.",
+  "src": {
+   "url": "https://github.com/bitcoin/bips/pull/2437",
+   "name": "bitcoin/bips PR #2437"
+  }
+ },
+ {
+  "iso": "2026-12-23T01:18",
+  "label": "Wed 23 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "mainnet set for 26 Jan 2027",
+  "title": "Geth schedules Glamsterdam on mainnet for 26 January",
+  "text": "Geth v1.17.12 (\"Beacon Optics\") publishes at 01:18 UTC and \"finally schedules the Amsterdam fork on Mainnet\" — the Glamsterdam upgrade that carries Ethereum's post-quantum execution-layer scope (EIP-7851 account migration and the additional signature verifiers settled on 17–18 December) — with mainnet activation on 26 January 2027 at 02:40:23pm UTC, following the ACD 251 decision, and operators urged to upgrade in time.\n\nThe client had already activated the fork on the Hoodi testnet (re-scheduled to 15 December in v1.17.11). Found by this watch on 23 December.",
+  "src": {
+   "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
+   "name": "go-ethereum release v1.17.12"
+  }
+ },
+ {
+  "iso": "2026-12-23",
+  "label": "Wed 23 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "mainnet live; opt-in; txs stay classical",
+  "title": "OKX's X Layer verifies post-quantum signatures on mainnet",
+  "text": "OKX's Ethereum layer 2 activates native verification of ML-DSA-65 and SLH-DSA signatures on its mainnet on 23 December, announced by founder Star Xu, who calls X Layer \"among the first public blockchains to bring native post-quantum signature verification to mainnet\". Users can create post-quantum wallets through OKX Wallet, EOAs can switch to a post-quantum key while keeping their address, and transactions using the new cryptography are tagged in the block explorer.\n\nVerification lives at the smart-contract, application and SDK level — ordinary transactions still use conventional signatures, and the network's block capacity was sized to absorb the larger signatures. The testnet phase had run since 12 December. First press was TokenPost at 10:28 GMT, before that morning's watch check; the announcement is Star Xu's X post.",
+  "src": {
+   "url": "https://crypto-economy.com/okxs-x-layer-brings-quantum-proof-signatures-to-mainnet/",
+   "name": "Crypto Economy (also The Defiant, TokenPost, TradingView)"
+  }
+ },
+ {
   "iso": "2026-12-20",
   "label": "Coming weeks",
   "cat": "policy",
@@ -4962,6 +5030,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://www.coinbase.com/blog/coinbase-s-product-readiness-for-post-quantum-and-other-cryptography-updates",
    "name": "Coinbase blog"
+  }
+ },
+ {
+  "iso": "2027-01-26T14:40",
+  "label": "26 Jan 2027",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": true,
+  "era": "Coming up",
+  "flag": null,
+  "title": "Glamsterdam activates on Ethereum mainnet",
+  "text": "The Amsterdam execution-layer hard fork — jointly branded Glamsterdam with the consensus-layer Gloas, and carrying the post-quantum Hegotá scope including EIP-7851 account migration and the new signature verifiers — activates on mainnet at 14:40:23 UTC, per Geth v1.17.12's scheduling of the ACD 251 decision. Operators must upgrade before the fork.",
+  "src": {
+   "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
+   "name": "go-ethereum release v1.17.12"
   }
  },
  {
