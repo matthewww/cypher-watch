@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-23T21:21";
+window.TODAY = "2026-12-24T11:30";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -4410,6 +4410,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-17T18:57",
+  "label": "Thu 17 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "33 founding members; accounts in 2027",
+  "title": "Base convenes a 33-member post-quantum working group",
+  "text": "Base, Coinbase's Ethereum layer 2, announces a Post-Quantum Working Group of 33 founding members drawn from wallets, exchanges, DeFi protocols and infrastructure providers — Coinbase, Ledger, Uniswap and Morpho named in press — to prepare the ecosystem for post-quantum accounts in 2027, with press reporting a Q1 2027 target.\n\nIt follows Base's 4 December roadmap for moving its full stack to post-quantum security during 2027, and gives the largest US exchange's L2 an organisational vehicle alongside Coinbase's own custody migration. Announced on base.org at 18:57 UTC on 17 December; found by this watch on 24 December, several checks after the fact.",
+  "src": {
+   "url": "https://base.org/blog/post-quantum-working-group",
+   "name": "Base blog (also CoinDesk, Crypto Briefing, Cryptopolitan)"
+  }
+ },
+ {
   "iso": "2026-12-19T14:43",
   "label": "Sat 19 Dec",
   "cat": "repos",
@@ -4835,6 +4852,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-22T17:13",
+  "label": "Tue 22 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "in-app detection; no urgency urged",
+  "title": "Coinbase Wallet starts flagging bitcoin on key-exposed addresses",
+  "text": "Coinbase Wallet publishes \"How Coinbase Wallet is preparing for the quantum era\": the self-custody app now automatically detects bitcoin held in previously spent addresses — where the public key already sits exposed on-chain — and guides those users in-app to move their funds to fresh native SegWit addresses that hide the key until first spend.\n\nCoinbase stresses there is \"no evidence that quantum computers can break wallet cryptography today\", calls any outside message about the transition a scam, and says it is moving internal signing and backup encryption to post-quantum standards while working with the Ethereum and Solana foundations and Base's working group. Found by this watch on 24 December.",
+  "src": {
+   "url": "https://crypto-economy.com/coinbase-wallet-outlines-its-plan-to-prepare-for-the-quantum-era/",
+   "name": "Crypto Economy (Coinbase blog; also TokenPost, bloomingbit, The Crypto Times)"
+  }
+ },
+ {
   "iso": "2026-12-22T18:49",
   "label": "Tue 22 Dec",
   "cat": "research",
@@ -4968,6 +5002,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://crypto-economy.com/okxs-x-layer-brings-quantum-proof-signatures-to-mainnet/",
    "name": "Crypto Economy (also The Defiant, TokenPost, TradingView)"
+  }
+ },
+ {
+  "iso": "2026-12-23",
+  "label": "Wed 23 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "threat",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "no deadline; 2027 priority",
+  "title": "IOSCO's Board urges markets to speed the move to post-quantum cryptography",
+  "text": "The Board of the International Organization of Securities Commissions, the global standards body for securities regulators, calls on market participants to accelerate \"a timely, risk-based transition to post-quantum cryptography\", warning that delay could expose sensitive information, raise migration costs and endanger critical market systems, and says it will treat quantum preparedness as a 2027 priority.\n\nIt notes some blockchain-based assets \"may face additional challenges in migrating systems and protocols\" because their ledgers rely natively on cryptography, and says AI developments \"may affect the identification of cryptographic weaknesses\" — assessed as posing no immediate, widespread threat. The statement, out by 23 December, accompanies IOSCO's November final report; no deadline is set. The primary is unfetchable from this check — text via a republication and three outlets.",
+  "src": {
+   "url": "https://www.disruptionbanking.com/2026/12/23/ioscos-statement-on-the-transition-to-post-quantum-cryptography/",
+   "name": "Disruption Banking (IOSCO statement; also Tokyo Brief, Funds Europe, BigGo)"
+  }
+ },
+ {
+  "iso": "2026-12-23",
+  "label": "Wed 23 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "third record fall in four days; data as of 23 Dec",
+  "title": "Exposed supply falls to 5.48 million BTC, 27.2%",
+  "text": "Glassnode's quantum dashboard counts 5.48 million BTC — 27.2% of supply — behind exposed public keys as of 23 December, a record 1.73 million BTC fall in 30 days and the third record fall in four days of data, after 20 December's 5.61 million (27.9%) and 22 December's 5.59 million (27.7%). A year earlier the count stood at 6.77 million BTC, 33.9%.\n\nOf what remains, 3.61 million sits behind reused addresses (1.57 million on exchanges) and 1.86 million in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK — 20% of the exposed stock; wallets over 1,000 BTC hold 2.31 million, 42%. Found by this watch on 24 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard"
   }
  },
  {

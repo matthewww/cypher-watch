@@ -8,14 +8,15 @@
 // file breaks the page. Read it back after writing.
 window.MIGRATION = {
   // The date the newest share point covers, YYYY-MM-DD. The page's "Updated" stamp reads it.
-  updated: "2026-12-22",
-  // 23 December 2026 check: Glassnode's dashboard shows 5.59m BTC (27.7%) as of
-  // 22 December — a record 1.61m BTC 30-day fall — added below, and Robinhood's
-  // reported Q1 2027 plan enters the sweeps list.
+  updated: "2026-12-23",
+  // 24 December 2026 check: Glassnode's dashboard shows 5.48m BTC (27.2%) as of
+  // 23 December — a record 1.73m BTC 30-day fall, the third record fall in four
+  // days' data — added below. No new named custodian quantification.
 
   // What changed on this page, newest first. d: a date label; t: one or two
   // sentences; u and n: an optional link and the name it reads as.
   log: [
+    { d: "24 December 2026", t: "Glassnode's quantum dashboard counts 5.48 million BTC — 27.2% of supply — behind exposed public keys as of 23 December: a record 1.73 million BTC fall in 30 days, the third record fall in four days of data after 20 December's −1.56 million and 22 December's −1.61 million. No new named custodian quantification this check.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "23 December 2026", t: "Glassnode's quantum dashboard counts 5.59 million BTC — 27.7% of supply — behind exposed public keys as of 22 December: a record 1.61 million BTC fall in 30 days, the second record fall in two days' data after 20 December's −1.56 million. The same check adds Robinhood's reported plan to move customer crypto to quantum-resistant addresses by end-Q1 2027 (The Block-sourced, no primary) to the sweeps list.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "21 December 2026", t: "Glassnode's quantum dashboard counts 5.61 million BTC — 27.9% of supply — behind exposed public keys as of 20 December: a record 1.56 million BTC fall in 30 days from about 7.17 million on 20 November, the first count below 30%, driven by the exchange sweeps (Binance's 506,400 BTC tranches, Upbit's move). The same day Coinbase says 92% of its cold-stored bitcoin now uses single-use keys with 8% left before its 19 January 2027 deadline, and BitGo publishes a roadmap putting 87% of custodied bitcoin at reduced quantum risk with 100% coverage targeted by Q1 2027.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "19 December 2026", t: "A new key-level quantification enters the share series: arXiv 2612.26891 (Kumar & Sahay, submitted 16 December, found in coverage 19 December) counts exposure under draft BIP 362 by matching public keys rather than addresses — 7.24 million BTC (35.96%) on 30 November, falling 878,277 BTC to 6.36 million (31.59%) by 13 December, independently matching Glassnode's and CryptoQuant's 31.6% of 12–13 December. Both of its points are added below; 98.8% of legacy P2PK had not moved.", u: "https://arxiv.org/abs/2612.26891", n: "arXiv 2612.26891" },
@@ -45,7 +46,8 @@ window.MIGRATION = {
     { iso: "2026-12-13", pct: 31.6, btc: 6.35, who: "CryptoQuant", u: "https://www.tokenpost.com/news/technology/76289", n: "CryptoQuant insight, via TokenPost", note: "published 15 December; matches Glassnode's 31.6% of a day earlier, and counts a 7.27 million BTC (36.1%) peak on 3 December and 7.23 million at end-November" },
     { iso: "2026-12-13", pct: 31.59, btc: 6.36, who: "Kumar & Sahay (arXiv 2612.26891)", u: "https://arxiv.org/abs/2612.26891", n: "arXiv 2612.26891", note: "the same 13 December as CryptoQuant's 31.6%, counted independently at key level under draft BIP 362 — the paper says its count matches an independent key-level count within 0.009%" },
     { iso: "2026-12-20", pct: 27.9, btc: 5.61, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found in coverage 21 December; the largest 30-day fall on record, −1.56 million BTC from about 7.17 million on 20 November; 43% of what remains sits in wallets over 1,000 BTC and Satoshi-era coins are 20% of the exposed stock" },
-    { iso: "2026-12-22", pct: 27.7, btc: 5.59, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 23 December; a record −1.61 million BTC 30-day fall, the second record fall in two days' data after 20 December's −1.56 million" }
+    { iso: "2026-12-22", pct: 27.7, btc: 5.59, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 23 December; a record −1.61 million BTC 30-day fall, the second record fall in two days' data after 20 December's −1.56 million" },
+    { iso: "2026-12-23", pct: 27.2, btc: 5.48, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 24 December; a record −1.73 million BTC 30-day fall, the third record fall in four days of data; 42% of what remains sits in wallets over 1,000 BTC and 2009 is the largest single reveal year at 1.07 million BTC (19%)" }
   ],
 
   // Full-week quantifications, oldest first, one row per report. end: the date
