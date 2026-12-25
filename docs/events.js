@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-24T21:19";
+window.TODAY = "2026-12-25T11:34";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -3798,6 +3798,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-15",
+  "label": "Mon 15 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "deadlines 2028 / 2031 / 2035",
+  "title": "Norway's NSM publishes a national post-quantum migration roadmap",
+  "text": "Norway's National Security Authority (NSM) publishes the country's national roadmap for migrating to post-quantum cryptography on 15 December. Organisations covered by the Security Act or the Digital Security Act must complete a cryptographic inventory, a risk assessment and a migration strategy by 1 January 2028, migrate high-risk and highest-priority systems by 1 January 2031, and everything remaining by 1 January 2035 with crypto-agility built in.\n\nNSM says a system that is not quantum-safe when a capable quantum computer arrives — possibly in the 2030s — will not meet the laws' security requirement, cites the AI findings as meaning there is \"considerably less time than previously assumed\", advises against quantum key distribution, and will run a sector progress forum from 2027. The same timeline is recommended for everyone else. Found by this watch on 25 December — Norwegian press covered it 15–16 December (digi.no, Computerworld); the NSM primary was not located from this check.",
+  "src": {
+   "url": "https://postquantum.com/pqc/norway-pqc-roadmap/",
+   "name": "PostQuantum.com (also digi.no, Computerworld; NSM primary unlocated)"
+  }
+ },
+ {
   "iso": "2026-12-16T11:57",
   "label": "Wed 16 Dec",
   "cat": "bitcoin",
@@ -5087,6 +5104,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://cryptobriefing.com/zcash-records-first-quantum-resistant-bonsai-spend-on-mainnet-after-nu8-activation/",
    "name": "Crypto Briefing (also TokenPost)"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Thu 24 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "preview network; mainnet unchanged",
+  "title": "Algorand demos four post-quantum signing schemes on its preview network",
+  "text": "Algorand's official account announces that its experimental FNet preview network now supports nine native signing methods for single-signer accounts — four post-quantum: Falcon-512, ML-DSA-44, ML-DSA-65 and ML-DSA-87 (FIPS 204) — with head of engineering d13_co demoing all nine inside one atomic transaction group. Mainnet still runs only Ed25519 and Falcon-1024.\n\nA protocol update on FNet is targeted for early January, with hybrid multisignature support in Q1 2027; ML-DSA-87 signatures exceed the 4,096-byte smart-contract size limit for now, and migration uses Algorand's existing rekeying so addresses stay put. Go-algorand pull requests #6841, #6738 and #6806 and the v5.1.2-stable release carry the work. Found by this watch on 25 December — the announcement was made on 24 December.",
+  "src": {
+   "url": "https://forklog.com/en/algorand-tests-four-new-post-quantum-signature-schemes",
+   "name": "ForkLog (Algorand on X; also The Defiant, Crypto News, Cryptopolitan)"
+  }
+ },
+ {
+  "iso": "2026-12-24",
+  "label": "Thu 24 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "fourth record fall in five days; data as of 24 Dec",
+  "title": "Exposed supply falls to 5.46 million BTC, 27.1%",
+  "text": "Glassnode's quantum dashboard counts 5.46 million BTC — 27.1% of supply — behind exposed public keys as of 24 December, a record 1.76 million BTC fall in 30 days and the fourth record fall in five days of data, after 20 December's 5.61 million (27.9%), 22 December's 5.59 million (27.7%) and 23 December's 5.48 million (27.2%). A year earlier the count stood at 6.77 million BTC, 33.9%.\n\nThe falls keep tracking the custodian sweeps and ordinary holders moving to fresh addresses; the remaining stock sits over a structural floor of roughly 1.86 million BTC in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK. Found by this watch on 25 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard"
   }
  },
  {
