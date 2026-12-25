@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-25T11:34";
+window.TODAY = "2026-12-25T21:20";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5138,6 +5138,57 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://quantum.glassnode.com/",
    "name": "Glassnode quantum dashboard"
+  }
+ },
+ {
+  "iso": "2026-12-25T04:30",
+  "label": "Fri 25 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "FY2027–2029 phases",
+  "title": "Fujitsu sets a three-phase post-quantum roadmap for its products",
+  "text": "Fujitsu publishes a roadmap for implementing post-quantum cryptography across its major products, services and internal systems: post-quantum-enabled key exchange for communications in fiscal 2027, data-at-rest measures for libraries, databases and storage by fiscal 2028, and certificates in major products and services by the end of calendar 2029.\n\nA crypto-agility infrastructure is to be built during 2027, so algorithms can be swapped by configuration as standards move; the plan cites NIST's 2024 standards and harvest-now-decrypt-later risk to long-lived data. Announced 25 December (Japanese release 13:30 JST, English wire 13:35 GMT).",
+  "src": {
+   "url": "https://www.jcnnewswire.com/pressrelease/112535/3/Fujitsu-develops-roadmap-for-Post-Quantum-Cryptography-(PQC)-transition",
+   "name": "Fujitsu press release (JCN Newswire)"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Fri 25 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "2031 target; task force",
+  "title": "Japan stands up a national post-quantum transition task force",
+  "text": "Japan's Digital Agency forms a Cryptographic Security and PQC Transition Task Force with four teams — migration policy, individual government systems, Government Cloud, and My Number card security — at an inaugural meeting addressed by Digital Minister Toshiharu Furukawa, who asked for a first checklist classifying cryptographic equipment within two weeks.\n\nPrime Minister Takaichi instructed the same day's Cybersecurity Strategic Headquarters meeting to begin preparing high-priority government systems for migration by 2031, against the National Cybersecurity Office's 2035 full-transition target, with a cryptographic inventory expected by January 2027. First reported by Nikkei CrossTech the same day.",
+  "src": {
+   "url": "https://crypto.news/japan-post-quantum-cryptography-task-force-2031/",
+   "name": "crypto.news (Nikkei CrossTech; also TokenPost, BigGo)"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Fri 25 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "RubyGems defaults to ML-DSA-65",
+  "title": "Ruby 4.1.0 ships post-quantum support and ML-DSA gem signing",
+  "text": "Ruby's Christmas release extends post-quantum cryptography across its standard libraries when built against OpenSSL 3.5 or later: the openssl gem adds key-encapsulation support such as ML-KEM via OpenSSL::PKey#encapsulate and #decapsulate, and RubyGems signs gems with ML-DSA — gem cert --build now creates an ML-DSA-65 key by default, falling back to RSA where OpenSSL lacks ML-DSA.\n\nTLS 1.3 uses a post-quantum-inclusive key exchange by default when the SSL library supports it. Classical algorithms remain available, so this is a default flip in one of the largest package ecosystems, not a removal.",
+  "src": {
+   "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+   "name": "ruby-lang.org release announcement"
   }
  },
  {

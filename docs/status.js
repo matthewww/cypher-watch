@@ -4,4 +4,4 @@
 // added: iso values of the events the last watch run added to the timeline — drives the
 // "Latest adds" filter on the page.
 window.STATUS = { findingsReleased: false, when: null, note: 'Anthropic released 223 Claude-authored working notes; the elliptic-curve attack mathematics remain unpublished',
-  added: ['2026-12-15', '2026-12-24', '2026-12-24'] };
+  added: ['2026-12-25T04:30', '2026-12-25', '2026-12-25'] };
