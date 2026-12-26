@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-26T10:59";
+window.TODAY = "2026-12-26T20:09";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5121,6 +5121,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://forum.zcashcommunity.com/t/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/60479",
    "name": "Zcash Community Forum, Zcash Foundation"
+  }
+ },
+ {
+  "iso": "2026-12-23T22:37",
+  "label": "Wed 23 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "devnet per press; backport open",
+  "title": "Aptos merges ML-DSA-44 signing across its stack",
+  "text": "Aptos's core repository lands ML-DSA-44 (FIPS 204) support in a series of merges: SingleKey/MultiKey authenticators and transaction protos (PRs #21235 and #21262), the framework verifier ml_dsa_44::signature_verify (PR #21282, merged 22 December at 20:37 UTC), and a CLI that signs and rotates account keys with SLH-DSA and ML-DSA-44 (PR #21279, merged 23 December at 22:37 UTC); a v1.50-release backport remains open.\n\nCrypto Briefing reports the option live on Aptos devnet on 26 December — single source, its page unfetchable from this check, and the original draft PR was closed without merging — while mainnet has run opt-in SLH-DSA signatures since 21 December, so the chain would carry two parallel NIST post-quantum schemes. Found by this watch on 26 December.",
+  "src": {
+   "url": "https://github.com/aptos-labs/aptos-core/pull/21279",
+   "name": "aptos-labs/aptos-core PR #21279 (also Crypto Briefing)"
   }
  },
  {
