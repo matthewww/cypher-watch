@@ -8,14 +8,18 @@
 // file breaks the page. Read it back after writing.
 window.MIGRATION = {
   // The date the newest share point covers, YYYY-MM-DD. The page's "Updated" stamp reads it.
-  updated: "2026-12-24",
-  // 25 December 2026 check: Glassnode's dashboard shows 5.46m BTC (27.1%) as of
-  // 24 December — a record 1.76m BTC 30-day fall, the fourth record fall in five
-  // days' data — added below. No new named custodian quantification.
+  updated: "2026-12-25",
+  // 26 December 2026 check: Glassnode's dashboard shows 5.46m BTC (27.1%) as of
+  // 25 December — a record 1.77m BTC 30-day fall, the fifth record fall in six
+  // days' data — added below. Gemini states 99.87% of its UTXO-chain assets sit
+  // at unexposed-key addresses after completing a wallet migration (sweeps row
+  // added; TokenPost report, no primary). An unnamed UTXO census of 23 December
+  // (5.62m BTC / 27.9% on a 21 December snapshot) stays out — unattributed model.
 
   // What changed on this page, newest first. d: a date label; t: one or two
   // sentences; u and n: an optional link and the name it reads as.
   log: [
+    { d: "26 December 2026", t: "Glassnode's quantum dashboard counts 5.46 million BTC — 27.1% of supply — behind exposed public keys as of 25 December: a record 1.77 million BTC fall in 30 days, the fifth record fall in six days of data. Gemini states 99.87% of its UTXO-chain assets sit at addresses with unexposed public keys after completing a wallet migration (added to the sweeps list; TokenPost report of an executive statement, no primary located). A UTXO census published 23 December that TokenPost reported as 5.62 million BTC / 27.9% on a 21 December snapshot stays out of the share series — the author and venue are unnamed in coverage, and it is a modelled analysis rather than a named-source count.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "25 December 2026", t: "Glassnode's quantum dashboard counts 5.46 million BTC — 27.1% of supply — behind exposed public keys as of 24 December: a record 1.76 million BTC fall in 30 days, the fourth record fall in five days of data after 20 December's −1.56 million, 22 December's −1.61 million and 23 December's −1.73 million. No new named custodian quantification this check.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "24 December 2026", t: "Glassnode's quantum dashboard counts 5.48 million BTC — 27.2% of supply — behind exposed public keys as of 23 December: a record 1.73 million BTC fall in 30 days, the third record fall in four days of data after 20 December's −1.56 million and 22 December's −1.61 million. No new named custodian quantification this check.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "23 December 2026", t: "Glassnode's quantum dashboard counts 5.59 million BTC — 27.7% of supply — behind exposed public keys as of 22 December: a record 1.61 million BTC fall in 30 days, the second record fall in two days' data after 20 December's −1.56 million. The same check adds Robinhood's reported plan to move customer crypto to quantum-resistant addresses by end-Q1 2027 (The Block-sourced, no primary) to the sweeps list.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
@@ -49,7 +53,8 @@ window.MIGRATION = {
     { iso: "2026-12-20", pct: 27.9, btc: 5.61, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found in coverage 21 December; the largest 30-day fall on record, −1.56 million BTC from about 7.17 million on 20 November; 43% of what remains sits in wallets over 1,000 BTC and Satoshi-era coins are 20% of the exposed stock" },
     { iso: "2026-12-22", pct: 27.7, btc: 5.59, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 23 December; a record −1.61 million BTC 30-day fall, the second record fall in two days' data after 20 December's −1.56 million" },
     { iso: "2026-12-23", pct: 27.2, btc: 5.48, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 24 December; a record −1.73 million BTC 30-day fall, the third record fall in four days of data; 42% of what remains sits in wallets over 1,000 BTC and 2009 is the largest single reveal year at 1.07 million BTC (19%)" },
-    { iso: "2026-12-24", pct: 27.1, btc: 5.46, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 25 December; a record −1.76 million BTC 30-day fall, the fourth record fall in five days of data" }
+    { iso: "2026-12-24", pct: 27.1, btc: 5.46, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 25 December; a record −1.76 million BTC 30-day fall, the fourth record fall in five days of data" },
+    { iso: "2026-12-25", pct: 27.1, btc: 5.46, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 26 December; a record −1.77 million BTC 30-day fall, the fifth record fall in six days of data — the total is unchanged from 24 December while the 30-day comparison deepens" }
   ],
 
   // Full-week quantifications, oldest first, one row per report. end: the date
@@ -183,6 +188,14 @@ window.MIGRATION = {
       t: "reportedly plans to move customer crypto — bitcoin and ether named — to fresh addresses that keep public keys hidden until first spend by end-Q1 2027, with all crypto assets on the platform quantum-resistant by the end of 2027, that part dependent on protocol upgrades the company does not control; no BTC amount stated. The report is sourced to The Block (first press Crypto Briefing 22 Dec 18:53 GMT) and no Robinhood statement has been located.",
       u: "https://cryptobriefing.com/robinhood-quantum-resistant-addresses-2027/",
       n: "Crypto Briefing (The Block-sourced; also WEEX, CoinGabbar, Cryptonews.net)"
+    },
+    {
+      iso: "2026-12-25",
+      who: "Gemini",
+      amount: null,
+      t: "says 99.87% of its assets on UTXO-based blockchains — bitcoin, Dogecoin, Litecoin, Bitcoin Cash and Zcash — now sit at addresses whose public keys have never been exposed, completing the change-address and balance-spreading plan outlined in mid-December; no BTC amount is stated. On-chain watchers separately reported about 40,000 BTC (~$2.56bn) leaving Gemini's hot wallet on 23 December without tying it to this migration or confirming where it went. The executive statement (Eric Kuhn) is reported via TokenPost (25 Dec) and CoinSpot (24 Dec); Gemini's own statement is unlocated.",
+      u: "https://tokenpost.com/news/technology/82231",
+      n: "TokenPost (also CoinSpot, TradingView)"
     }
   ]
 };

@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-25T21:20";
+window.TODAY = "2026-12-26T10:59";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -2984,6 +2984,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "2026-12-10",
   "label": "Thu 10 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "app-layer; existing hardware",
+  "title": "Tangem runs a post-quantum-protected transaction on Ethereum mainnet",
+  "text": "The hardware-wallet maker sends 1 USDC on Ethereum mainnet on 10 December through a \"Quantum Bridge\" smart account requiring two approvals: an ECDSA signature from the card's secure element and a post-quantum leanSPHINCS signature produced on the user's phone — keys derived from card entropy, used once and wiped — with the on-chain contract rejecting the transfer unless both verify.\n\nNo Ethereum protocol change and no hardware replacement: all existing Tangem cards and rings qualify via an app update, at about 12 times a normal transfer in gas. The demo is in Tangem's 19 December blog; press caught up 24–26 December. Ethereum is the first supported network, with more chains to follow as they adopt post-quantum verification.",
+  "src": {
+   "url": "https://tangem.com/en/blog/post/inside-quantum-bridge/",
+   "name": "Tangem blog (press: The Fintech Times, bloomingbit)"
+  }
+ },
+ {
+  "iso": "2026-12-10",
+  "label": "Thu 10 Dec",
   "cat": "bitcoin",
   "key": false,
   "sentiment": "defence",
@@ -4310,6 +4327,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "2026-12-18",
   "label": "Fri 18 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "two proposals in governance",
+  "title": "Tezos teams submit Vienna proposals for post-quantum accounts",
+  "text": "Nomadic Labs, Trilitech and Functori submit two protocol-upgrade proposals — Vienna A and Vienna B — to Tezos's on-chain governance, both introducing \"stateful accounts\" that decouple an account's address from the keys authorising its transactions: holders can add, replace or upgrade signing keys with post-quantum ones without changing addresses or moving assets, and each stateful account carries a rescue key to prove ownership if a future amendment retires an insecure scheme.\n\nVienna B also shortens governance for future upgrades to about six weeks. Bakers have until 31 December to back a version, and the teams entered governance before finishing their usual validation, calling a pre-activation patch more likely than normal; mainnet activation would follow around 25 February 2027 if approved. No specific signature schemes are named. Found in coverage on 26 December — the submission was 18 December and first press came 24 December.",
+  "src": {
+   "url": "https://www.tokenpost.com/news/technology/82482",
+   "name": "TokenPost (also The Cryptonomist, Crypto News, CoinGabbar, Cryptonews.net)"
+  }
+ },
+ {
+  "iso": "2026-12-18",
+  "label": "Fri 18 Dec",
   "cat": "bitcoin",
   "key": false,
   "sentiment": "defence",
@@ -5189,6 +5223,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
    "name": "ruby-lang.org release announcement"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Fri 25 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "99.87% unexposed; primary unlocated",
+  "title": "Gemini completes a wallet migration to limit quantum exposure",
+  "text": "TokenPost reports the exchange has completed migrating wallet infrastructure so that — by executive Eric Kuhn's figure — 99.87% of its assets on UTXO-based blockchains (bitcoin, Dogecoin, Litecoin, Bitcoin Cash and Zcash) sit at addresses whose public keys have never been exposed, after outlining fresh change addresses and wider balance-spreading in mid-December.\n\nCoinSpot carried the same story a day earlier; on-chain watchers separately reported about 40,000 BTC (~$2.56bn) leaving Gemini's hot wallet on 23 December, without confirming it as this migration or where it went. No Gemini primary statement is located, so treat the figures as reported. Found by this watch on 26 December.",
+  "src": {
+   "url": "https://tokenpost.com/news/technology/82231",
+   "name": "TokenPost (also CoinSpot, TradingView; on-chain: Bitcoinist, Cryptonews.net)"
+  }
+ },
+ {
+  "iso": "2026-12-25",
+  "label": "Fri 25 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "fifth record fall in six days; data as of 25 Dec",
+  "title": "Exposed supply steady at 5.46 million BTC as the record fall deepens",
+  "text": "Glassnode's quantum dashboard counts 5.46 million BTC — 27.1% of supply — behind exposed public keys as of 25 December, a record 1.77 million BTC fall in 30 days and the fifth record fall in six days of data, after 20 December's 5.61 million (27.9%), 22 December's 5.59 million (27.7%), 23 December's 5.48 million (27.2%) and 24 December's 5.46 million (27.1%).\n\nThe total is unchanged on the day while the 30-day comparison deepens; the remaining stock sits over a structural floor of roughly 1.86 million BTC in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK. Found by this watch on 26 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard"
   }
  },
  {
