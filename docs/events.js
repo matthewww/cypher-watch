@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-26T20:09";
+window.TODAY = "2026-12-27T11:11";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5271,6 +5271,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "flag": "fifth record fall in six days; data as of 25 Dec",
   "title": "Exposed supply steady at 5.46 million BTC as the record fall deepens",
   "text": "Glassnode's quantum dashboard counts 5.46 million BTC — 27.1% of supply — behind exposed public keys as of 25 December, a record 1.77 million BTC fall in 30 days and the fifth record fall in six days of data, after 20 December's 5.61 million (27.9%), 22 December's 5.59 million (27.7%), 23 December's 5.48 million (27.2%) and 24 December's 5.46 million (27.1%).\n\nThe total is unchanged on the day while the 30-day comparison deepens; the remaining stock sits over a structural floor of roughly 1.86 million BTC in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK. Found by this watch on 26 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard"
+  }
+ },
+ {
+  "iso": "2026-12-26T21:30",
+  "label": "Sat 26 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "design proposal; audit outstanding",
+  "title": "qsecp512k1: a 512-bit curve proposal enters Bitcoin's debate",
+  "text": "Kryptomacht posts \"Qsecp512k1: a 512-bit alternative to P-521 for Bitcoin\" on Delving Bitcoin: secp256k1's own equation y² = x³ + 7 held over a new 512-bit prime field, released as a MIT-licensed C++23 library with Lean 4 proofs, benchmarks and a Schnorr512 scheme — 64-byte public keys and 128-byte signatures, smaller than P-521's, at a claimed 256-bit classical security level.\n\nThe author still recommends keeping secp256k1 for now, but argues that if Bitcoin ever adopts a larger curve it should keep secp256k1's design lineage rather than take a NIST curve. Replies led by dplusplus1024 immediately object that a replacement curve should drop the GLV endomorphism the k1 family carries, quoting a libsecp256k1 author calling such curves a \"very special degenerate kind\"; the author concedes one slip and defends the rest. No independent audit exists yet.",
+  "src": {
+   "url": "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin",
+   "name": "Delving Bitcoin"
+  }
+ },
+ {
+  "iso": "2026-12-26",
+  "label": "Sat 26 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "record 30-day fall unchanged; data as of 26 Dec",
+  "title": "Exposed supply edges down to 5.45 million BTC",
+  "text": "Glassnode's quantum dashboard counts 5.45 million BTC — 27.1% of supply — behind exposed public keys as of 26 December, down just 10,000 BTC on the day with the record 1.77 million BTC 30-day fall unchanged, after 20 December's 5.61 million (27.9%) through 25 December's 5.46 million (27.1%). A year earlier the count stood at 6.77 million BTC, 33.9%.\n\nThe holiday lull slows the outflow of coins from exposed keys; the remaining stock sits over a structural floor of roughly 1.86 million BTC in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK. Found by this watch on 27 December.",
   "src": {
    "url": "https://quantum.glassnode.com/",
    "name": "Glassnode quantum dashboard"
