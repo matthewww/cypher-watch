@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-27T11:11";
+window.TODAY = "2026-12-27T20:41";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5308,6 +5308,57 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://quantum.glassnode.com/",
    "name": "Glassnode quantum dashboard"
+  }
+ },
+ {
+  "iso": "2026-12-26T22:24",
+  "label": "Sat 26 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "spec updates for devnet-2",
+  "title": "Ethereum's post-quantum registration spec readied for hegota-devnet-2",
+  "text": "PR #12998, \"hegota-devnet-2 updates\", merges into ethereum/EIPs at 22:24 UTC, refining the draft that turns post-quantum material registration into EIP-7685 requests drained from two system-call contracts.\n\nEarlier merges the same week set gas figures for 2,394-byte registrations, added a two-block registration-queue example and stopped requests being dequeued before a minimum age — the registration machinery is being actively specced for the second Hegotá devnet. Found by this watch on 27 December; the merge landed between the previous day's checks.",
+  "src": {
+   "url": "https://github.com/ethereum/EIPs/pull/12998",
+   "name": "ethereum/EIPs PR #12998"
+  }
+ },
+ {
+  "iso": "2026-12-27T14:53",
+  "label": "Sun 27 Dec",
+  "cat": "ai",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "Carbon and Neon; rollout under way",
+  "title": "Google DeepMind bars Gemini from weakening cryptography",
+  "text": "Google DeepMind publishes \"Dedicated cryptanalysis safeguards for Gemini\": dedicated safeguards have started rolling out on Gemini's latest models, presently Carbon and Neon, and the Generative AI Prohibited Use Policy is updated to state explicitly that using the models \"to reduce the security of widely used cryptography is prohibited\".\n\nBlocked are attempts to break widely used cryptographic schemes, weaken the hardness assumptions cryptography relies on, or shrink complexity-class gaps in ways that affect cryptography; still allowed are porting code to post-quantum schemes, cryptographic library work, security reviews and academic study of cryptanalysis. Google expects some false-positive refusals and is refining the guardrails — the third major lab to restrict AI-assisted cryptanalysis after Anthropic's 8 December ban and OpenAI's enforcement.",
+  "src": {
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "name": "Google DeepMind blog"
+  }
+ },
+ {
+  "iso": "2026-12-27T18:10",
+  "label": "Sun 27 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "neutral",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "draft; review pending",
+  "title": "EF researchers draft EIP-8588 to disable post-quantum registration",
+  "text": "Ignacio Hagopian and Toni Wahrstätter open ethereum/EIPs PR #13044, a draft \"Disable Post-Quantum Material Registration\" that reviewer abcoathup suggests numbering EIP-8588: at a fixed block, each of EIP-8483's two registration contracts is disabled with one system call that trips the inhibitor the deployed contracts already carry, and the end-of-block dequeue calls stop — no further post-quantum registration requests are produced.\n\nQueued requests are deliberately not drained first: draining would make the deadline depend on a queue anyone can extend at no fee, while a fixed block gives a deadline known in advance. Draft status, CI errors flagged, editorial review pending.",
+  "src": {
+   "url": "https://github.com/ethereum/EIPs/pull/13044",
+   "name": "ethereum/EIPs PR #13044"
   }
  },
  {
