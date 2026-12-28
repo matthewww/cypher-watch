@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-27T20:41";
+window.TODAY = "2026-12-28T13:11";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5359,6 +5359,74 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://github.com/ethereum/EIPs/pull/13044",
    "name": "ethereum/EIPs PR #13044"
+  }
+ },
+ {
+  "iso": "2026-12-27",
+  "label": "Sun 27 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "record 30-day fall deepens; data as of 27 Dec",
+  "title": "Exposed supply holds at 5.45 million BTC, 27.1%",
+  "text": "Glassnode's quantum dashboard counts 5.45 million BTC — 27.1% of supply — behind exposed public keys as of 27 December, unchanged on the day, while the record 30-day fall deepens to 1.78 million BTC, now the largest on record, after 20 December's 5.61 million (27.9%) through 26 December's 5.45 million. A year earlier the count stood at 6.77 million BTC, 33.9%.\n\nThe remaining stock sits over a structural floor of roughly 1.86 million BTC in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK; reused addresses hold 3.59 million (1.55 million on exchanges). Found by this watch on 28 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard"
+  }
+ },
+ {
+  "iso": "2026-12-28T00:12",
+  "label": "Mon 28 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "draft BIP, posted to Delving",
+  "title": "Draft BIP: PSBT fields for P2MR",
+  "text": "jeanpablojp posts a draft BIP noting that BIP 360 never specified how a PSBT carries a P2MR input or output, proposing two new input fields — PSBT_IN_P2MR_LEAF_SCRIPT and PSBT_IN_P2MR_SCRIPT_SIG — because reusing BIP 371's Taproot fields breaks: Core validates PSBT_IN_TAP_LEAF_SCRIPT keys as BIP 341 control blocks, and its SIGHASH_ALL default makes a 64-byte P2MR signature in PSBT_IN_TAP_SCRIPT_SIG trigger a sighash mismatch.\n\nCross-library tests over BIP 360's spend vectors find depth-zero leaf inputs rejected by Bitcoin Core, HWI, btcd, rust-bitcoin and libwally (only bitcoinjs-lib accepts), and btcd, rust-bitcoin and libwally misreading the first Merkle-path hash as a Taproot internal key about half the time; 32-byte X-only keys only for now, longer Waystone and Hashstone keys deferred. Posted at 00:12 UTC; the draft, PSBTs and build scripts sit on the author's fork.",
+  "src": {
+   "url": "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051",
+   "name": "Delving Bitcoin"
+  }
+ },
+ {
+  "iso": "2026-12-28T00:50",
+  "label": "Mon 28 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "alpha; softfork proposal; Lean 4 proofs",
+  "title": "RegScript: a formally verified script upgrade built for post-quantum signatures",
+  "text": "Jeremy Rubin posts the RegScript alpha on Delving Bitcoin: a register-based upgrade to Bitcoin Script — \"a little microcontroller for Bitcoin\" with 15 registers, bounded loops and a 520,000-byte memory budget — shipping as a new P2MR leaf version and intended as a softfork, aimed at cryptographic agility so future signature schemes need no further consensus change.\n\nA complete SHRINCS (BXMSS-8) verifier fits in 193 bytes of RegScript with a 660-byte signature (891-byte witness), and the stateless fallback in 197 bytes with 5,777-byte signatures. An executable Lean 4 specification and a generated standalone C11 interpreter carry proofs that they agree on acceptance and resource accounting, with a separate proof for a compiled RISC-V binary via Sail. Open questions cover memory limits, program compression and the opcode set; press covered it the same day as a draft enabling post-quantum signatures without soft forks.",
+  "src": {
+   "url": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
+   "name": "Delving Bitcoin (also Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-28",
+  "label": "Mon 28 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "phased; task force January",
+  "title": "South Korea's FSC sets a phased post-quantum plan for finance — crypto included",
+  "text": "The Financial Services Commission announces a plan moving banks, insurers, investment firms, payment services and crypto exchanges to post-quantum cryptography, citing harvest-now-decrypt-later risk. A public-private task force launches in January 2027 to build a roadmap and unified transition standards; the first phase upgrades general financial infrastructure — online banking, card payments, trading platforms — with classical and post-quantum cryptography running in parallel.\n\nFrom the second half of 2027 quantum resilience joins crypto-exchange listing reviews, assessing private-key protection and whether projects have migration roadmaps, while custody guidance tells exchanges to keep only necessary funds in hot wallets, rotate hot-wallet addresses and avoid addresses with exposed public keys. The crypto transition itself starts in Q4 2027 — user authentication and communication channels first — with remaining infrastructure running through 2028–2030, and the requirements may extend to stablecoin issuers. Reported from 06:00 GMT by Yonhap and Korean business press, then The Block, Crypto Briefing, The Defiant and ForkLog.",
+  "src": {
+   "url": "https://forklog.com/en/south-korea-unveils-plan-to-protect-financial-sector-from-quantum-threats",
+   "name": "ForkLog (also Yonhap, Chosunbiz, The Block, Crypto Briefing)"
   }
  },
  {
