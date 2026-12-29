@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-28T13:11";
+window.TODAY = "2026-12-29T00:38";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5427,6 +5427,57 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://forklog.com/en/south-korea-unveils-plan-to-protect-financial-sector-from-quantum-threats",
    "name": "ForkLog (also Yonhap, Chosunbiz, The Block, Crypto Briefing)"
+  }
+ },
+ {
+  "iso": "2026-12-28",
+  "label": "Mon 28 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "OpenSSH 10.7 ships a sweeping post-quantum update",
+  "text": "OpenSSH releases 10.7, framed as the project's \"initial response to the growing uncertainty about classical cryptography\": new composite ML-DSA-87 + ECDSA P-384 signatures and certificates (ssh-mldsa87-p384, per the SSHM working-group draft), ES384 — P-384 — FIDO security keys as a stopgap until post-quantum tokens exist, and the bundled libcrux updated for ML-KEM and ML-DSA.\n\nssh-keygen's default key type flips from ed25519 to ECDSA P-384, the default signature preference order puts the PQ hybrids (mldsa44-ed25519, mldsa87-p384) first, and key exchange now prefers nistp384 and nistp521 ahead of curve25519. The next release will disable finite-field Diffie-Hellman in the client and sub-384-bit curve Diffie-Hellman server-side.",
+  "src": {
+   "url": "https://www.openssh.org/txt/release-10.7",
+   "name": "OpenSSH 10.7 release notes"
+  }
+ },
+ {
+  "iso": "2026-12-28T15:45",
+  "label": "Mon 28 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "~9.6m staked ETH; vote 11 Jan",
+  "title": "Lido puts its staked ETH on a post-quantum migration clock",
+  "text": "Lido contributors publish the \"Lido Core Staking PQAI plan\" on research.lido.fi, as Ethereum prepares to replace BLS validator signatures with the hash-based leanXMSS at the Izar fork in the first half of 2027. Lido — about 9.6 million staked ETH, the largest staking protocol — migrates in two steps: LIP-46, a vote starting 11 January 2027, lets node operators register post-quantum material, and a core upgrade (LIP-49 and LIP-50) switches Lido's keys to the new scheme hours before Izar.\n\nstETH holders need do nothing, but node operators must register post-quantum material for every validator or exit it, with a deposit cutoff one month before Izar; validators that fail to register exit at Izar and sit locked for roughly 73 days without rewards, and CMv1 and SDVT are deprecated ahead of the fork. Press coverage (The Defiant, unchainedcrypto, TokenPost, The Crypto Times) ran from 28 December 16:03 GMT.",
+  "src": {
+   "url": "https://research.lido.fi/t/lido-core-staking-pqai-plan/12348",
+   "name": "research.lido.fi (Lido DAO research forum)"
+  }
+ },
+ {
+  "iso": "2026-12-28T17:12",
+  "label": "Mon 28 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "second PQ devnet; Izar rehearsal",
+  "title": "Ethereum spins up orb-devnet-1 to fine-tune PQ Orbit",
+  "text": "Ethereum developer Terence (terencechain) announces on X that orb-devnet-1 is live — the second dedicated post-quantum consensus testnet after last month's pq-devnet-1: eight consensus clients, 51 nodes, 45,216 validators and 22.8 million ETH staked in simulation.\n\nThe goal is collecting performance data across clients to fine-tune PQ Orbit, the design Ethereum's core developers selected on 22 December to headline the Izar upgrade, ahead of that fork. Press picked the announcement up from about 17:12 GMT (CoinGape first, then Coin Edition, PrimeXBT and CryptoRank).",
+  "src": {
+   "url": "https://x.com/terencechain/status/2137572795114799353",
+   "name": "Terence on X (also CoinGape, Coin Edition, CryptoRank)"
   }
  },
  {
