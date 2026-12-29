@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-29T12:37";
+window.TODAY = "2026-12-29T22:14";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5141,6 +5141,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-23T20:43",
+  "label": "Wed 23 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "mainnet 7 Jan 2027, 06:27 UTC",
+  "title": "Ethereum dates the attester-slashing pause: 7 January",
+  "text": "PR #13022, \"Update EIP-8560: Activate at an epoch set per network\", merges into ethereum/EIPs at 20:43 UTC and fixes mainnet activation of EIP-8560 at epoch 501248 — 7 January 2027, 06:27:35 UTC — the same epoch on Hoodi and Sepolia, weeks ahead of the 26 January Glamsterdam fork. From activation until the Izar fork, a block containing an attester slashing is invalid.\n\nACDC #194 had formalised the EIP for Glamsterdam on 22 December and client teams then moved it earlier; the pause guards the window in which forging one aggregate BLS public key could slash up to 131,072 validators, before the Izar fork replaces validators' BLS signatures with hash-based leanXMSS (EIP-8530). Confirmation ran on the 29 December ACDE #252 agenda, and press surfaced the January date the same day.",
+  "src": {
+   "url": "https://github.com/ethereum/EIPs/pull/13022",
+   "name": "ethereum/EIPs PR #13022"
+  }
+ },
+ {
   "iso": "2026-12-24",
   "label": "Thu 24 Dec",
   "cat": "repos",
@@ -5495,6 +5512,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://x.com/terencechain/status/2137572795114799353",
    "name": "Terence on X (also CoinGape, Coin Edition, CryptoRank)"
+  }
+ },
+ {
+  "iso": "2026-12-29",
+  "label": "Tue 29 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "hybrid TLS January; P-256 CA exit after Chrome",
+  "title": "Android moves its default TLS stack post-quantum",
+  "text": "Google's Android team publishes its plan for securing network connections: hybrid X25519MLKEM768 becomes the preferred TLS 1.3 key exchange on supported Android 12 and higher devices through January 2027 — Conscrypt-based surfaces such as HttpsURLConnection and common embedded clients like OkHttp get it via Google Play system updates — and the classical fallback order is updated to prefer P-384 ahead of X25519 and P-256, a change already in early rollout.\n\nAndroid will distrust public ECDSA P-256 CA root and intermediate certificates shortly after Chrome's March 2027 transition (P-256 leaf certificates stay accepted), add support for private ML-DSA trust anchors in early 2027, and build a post-quantum trust store on Merkle Tree Certificates later in the year. Developers are told to move server chains off P-256 CA keys and check that TLS terminators handle multi-packet ClientHellos — the world's largest operating system putting its default network path on the hybrid post-quantum exchange.",
+  "src": {
+   "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+   "name": "Android developers blog"
+  }
+ },
+ {
+  "iso": "2026-12-29T22:09",
+  "label": "Tue 29 Dec",
+  "cat": "research",
+  "key": false,
+  "sentiment": "threat",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "unaudited research; state is the problem",
+  "title": "SHRINCS tested on DIY hardware: state is the problem",
+  "text": "A Delving Bitcoin evaluation runs the draft SHRINCS scheme on the Kendryte K210 — the dual-core RV64 chip inside the Krux DIY air-gapped wallet — in an exact-instruction emulator and on a physical board. With a cached signature tree, stateful BXMSS-8 signing drops to about 2.5–3.8 ms (from 0.58–0.87 s uncached), keygen 1.3–2.8 s, verification 1–10 ms — but the stateless 5,777-byte fallback takes about 40 seconds per signature on the real board, impractical for interactive use.\n\nThe larger finding is state: \"The cryptography operations fit on a K210. The state rules do not.\" The author demonstrates a leaf-reuse forgery after restoring an old counter (about 2^26 grinds for a lucky pair), so stateful signing stays research-only on cheap devices, and the never-back-up-the-counter rule locks stateful signing to a single physical device — device loss means a permanent downgrade to the heavy stateless signatures. Unaudited research, explicitly not for real funds.",
+  "src": {
+   "url": "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092",
+   "name": "Delving Bitcoin"
   }
  },
  {
