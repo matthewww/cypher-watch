@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-29T00:38";
+window.TODAY = "2026-12-29T12:37";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5444,6 +5444,23 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://www.openssh.org/txt/release-10.7",
    "name": "OpenSSH 10.7 release notes"
+  }
+ },
+ {
+  "iso": "2026-12-28T13:20",
+  "label": "28 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "draft",
+  "title": "Draft EIP to disable post-quantum material registration",
+  "text": "Ethereum's draft EIP-8588 lands in the EIPs repo: at a fixed block one system call trips the built-in inhibitor of each of EIP-8483's two PQ registration request contracts, and the end-of-block dequeue calls stop, so queued registrations are deliberately not drained. It gives the ACDC #194 plan to stop PQ registration before the Izar fork a fixed, unextendable deadline. Whether it takes a number and a fork slot remains open.",
+  "src": {
+   "url": "https://github.com/ethereum/EIPs/pull/13044",
+   "name": "ethereum/EIPs PR #13044"
   }
  },
  {

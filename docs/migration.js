@@ -8,14 +8,16 @@
 // file breaks the page. Read it back after writing.
 window.MIGRATION = {
   // The date the newest share point covers, YYYY-MM-DD. The page's "Updated" stamp reads it.
-  updated: "2026-12-27",
-  // 28 December 2026 check: Glassnode's dashboard shows 5.45m BTC (27.1%) as of
-  // 27 December — unchanged on the day, with the record 30-day fall deepening
-  // to 1.78m BTC — added below. No new custodian quantification this check.
+  updated: "2026-12-28",
+  // 29 December 2026 check: Glassnode's dashboard shows 5.44m BTC (27.0%) as of
+  // 28 December — down about 10,000 BTC on the day, record 30-day fall
+  // unchanged — added below. Strike's reported 93.2% quantum-resistant custody
+  // claim stays out: single outlet, statement unverified.
 
   // What changed on this page, newest first. d: a date label; t: one or two
   // sentences; u and n: an optional link and the name it reads as.
   log: [
+    { d: "29 December 2026", t: "Glassnode's quantum dashboard counts 5.44 million BTC — 27.0% of supply — behind exposed public keys as of 28 December: down about 10,000 BTC on the day, with the record 1.78 million BTC 30-day fall unchanged. No new named custodian quantification this check: Strike's reported claim that its bitcoin custody is 93.2% quantum-resistant (Coinfomania, 29 December) stays out — single outlet, and neither the statement itself nor a second outlet could be found.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "28 December 2026", t: "Glassnode's quantum dashboard counts 5.45 million BTC — 27.1% of supply — behind exposed public keys as of 27 December: the total is unchanged on the day while the record 30-day fall deepens to 1.78 million BTC, now the largest on record. No new named custodian quantification this check.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "27 December 2026", t: "Glassnode's quantum dashboard counts 5.45 million BTC — 27.1% of supply — behind exposed public keys as of 26 December: the total edges down 10,000 BTC on the day while the record 1.77 million BTC 30-day fall stays unchanged. No new named custodian quantification this check.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
     { d: "26 December 2026", t: "Glassnode's quantum dashboard counts 5.46 million BTC — 27.1% of supply — behind exposed public keys as of 25 December: a record 1.77 million BTC fall in 30 days, the fifth record fall in six days of data. Gemini states 99.87% of its UTXO-chain assets sit at addresses with unexposed public keys after completing a wallet migration (added to the sweeps list; TokenPost report of an executive statement, no primary located). A UTXO census published 23 December that TokenPost reported as 5.62 million BTC / 27.9% on a 21 December snapshot stays out of the share series — the author and venue are unnamed in coverage, and it is a modelled analysis rather than a named-source count.", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard" },
@@ -55,7 +57,8 @@ window.MIGRATION = {
     { iso: "2026-12-24", pct: 27.1, btc: 5.46, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 25 December; a record −1.76 million BTC 30-day fall, the fourth record fall in five days of data" },
     { iso: "2026-12-25", pct: 27.1, btc: 5.46, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 26 December; a record −1.77 million BTC 30-day fall, the fifth record fall in six days of data — the total is unchanged from 24 December while the 30-day comparison deepens" },
     { iso: "2026-12-26", pct: 27.1, btc: 5.45, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 27 December; down 10,000 BTC on the day with the record −1.77 million BTC 30-day fall unchanged — the holiday lull slows the sweeps" },
-    { iso: "2026-12-27", pct: 27.1, btc: 5.45, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 28 December; the total is unchanged from 26 December while the record 30-day fall deepens from −1.77 million to −1.78 million BTC, the largest on record" }
+    { iso: "2026-12-27", pct: 27.1, btc: 5.45, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 28 December; the total is unchanged from 26 December while the record 30-day fall deepens from −1.77 million to −1.78 million BTC, the largest on record" },
+    { iso: "2026-12-28", pct: 27.0, btc: 5.44, who: "Glassnode", u: "https://quantum.glassnode.com/", n: "Glassnode quantum dashboard", note: "found by the watch on 29 December; down about 10,000 BTC on the day while the record −1.78 million BTC 30-day fall stays unchanged — the sweeps are holding at the holiday lull" }
   ],
 
   // Full-week quantifications, oldest first, one row per report. end: the date

@@ -4,4 +4,4 @@
 // added: iso values of the events the last watch run added to the timeline — drives the
 // "Latest adds" filter on the page.
 window.STATUS = { findingsReleased: false, when: null, note: 'pending any technical write-up of the elliptic-curve attack; the attack mathematics remain unpublished',
-  added: ['2026-12-28', '2026-12-28T15:45', '2026-12-28T17:12'] };
+  added: ['2026-12-28T13:20'] };
