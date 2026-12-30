@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-30T11:54";
+window.TODAY = "2026-12-30T22:07";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5566,6 +5566,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   }
  },
  {
+  "iso": "2026-12-30T03:22",
+  "label": "Wed 30 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": null,
+  "title": "EIP-8141 takes its overhaul as the quantum-safe account EIP",
+  "text": "Three pull requests against ethereum/EIPs merge in the early hours of 30 December, completing a major revision of EIP-8141, the keystore-based account EIP for quantum-safe Ethereum accounts: transactions, frames and receipts become SSZ types with tree hashes (#12845), tx.sender survives a SELFDESTRUCT so a frame transaction cannot run twice (#13016), and EIP-8360 fixes the TCREATE opcode (#13062). A same-day draft (#13074) changes the LEANSPHINCS_VERIFIER claim to the Keccak-256 hash of a 40-byte public key.\n\nPress the same day reports Vitalik Buterin outlining the revised plan and pressing for a fast rollout of quantum-safe accounts ahead of the 26 January Glamsterdam fork, which carries the Hegotá post-quantum scope.",
+  "src": {
+   "url": "https://github.com/ethereum/EIPs/pull/12845",
+   "name": "ethereum/EIPs PR #12845"
+  }
+ },
+ {
+  "iso": "2026-12-30T07:00",
+  "label": "Wed 30 Dec",
+  "cat": "research",
+  "key": false,
+  "sentiment": "threat",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "first exploit through a deployed PQ migration",
+  "title": "Exploit drains ~230,000 TAO through Bittensor's post-quantum key migration",
+  "text": "Block production on Bittensor stalls from about 07:00 UTC after roughly 230,000 TAO — some $37 million — is moved out of large wallets through the chain's new post-quantum key-migration path: the transfers carry post-quantum keys, planted by proof-based migrations that forged account–key associations. The underlying flaw is a RISC Zero zkVM vulnerability, disclosed 15 December, that lets a fraudulent computation receipt pass verification; some coverage blames the migration itself, the technical reporting points to the bug.\n\nRuntime 606 (17:54 UTC) disables proof-based migration and runtime 607 (18:22 UTC) removes six forged account–key links; about 91,000 TAO is recovered and co-founder Jacob Steeves pledges repayment in TAO. TAO falls about 10%, wrapped TAO depegs ~85%, and Coinbase, Upbit and Bithumb suspend TAO. The story's first large exploit through a deployed post-quantum mechanism — though not a break of the cryptography itself.",
+  "src": {
+   "url": "https://crypto.news/bittensor-hack-sees-91000-tao-recovered-as-co-founder-pledges-compensation/",
+   "name": "crypto.news (also CoinDesk, The Defiant, subtensor releases v606/v607)"
+  }
+ },
+ {
   "iso": "2026-12-30T09:17",
   "label": "Wed 30 Dec",
   "cat": "bitcoin",
@@ -5580,6 +5614,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-completes-first-phase-of-cold-wallet-migration-to-prepare-for-post-quantum-threats-302976297.html",
    "name": "PR Newswire (HashKey Holdings)"
+  }
+ },
+ {
+  "iso": "2026-12-30T20:41",
+  "label": "Wed 30 Dec",
+  "cat": "repos",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "secp256k1 kept; three BIP drafts",
+  "title": "Waystone publishes its BIP drafts — and keeps secp256k1",
+  "text": "Matt Corallo posts \"Waystone Updates\" on Delving Bitcoin and the team opens three BIP drafts — Wayscript (instagibbs), Waystone (murchandamus) and \"Schnorr signatures for secp521r1\" (real-or-random) — in the BitcoinWaystone/bips repository, two of them briefly filed against bitcoin/bips and withdrawn the same day. The reversal: after debate over secp256k1's security, Waystone will allow standalone secp256k1 in the new output type, with stronger cryptography available and \"strongly recommended\" in every leaf — banning it lacked rough consensus.\n\nThe authors acknowledge claims of actual breakthroughs in subexponential ECDLP classes — on their reading the first major improvement beyond Pollard's rho since 1985 — but stress no known algorithm beats the 128-bit security level and better attacks are unlikely to be economically beneficial except against high-value UTXOs. CoinDesk reported \"rough consensus in sight\" the same evening.",
+  "src": {
+   "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+   "name": "Delving Bitcoin (also CoinDesk, BitcoinWaystone/bips PRs #1–3)"
+  }
+ },
+ {
+  "iso": "2026-12-30",
+  "label": "Wed 30 Dec",
+  "cat": "policy",
+  "key": false,
+  "sentiment": "threat",
+  "impact": 3,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "first official naming of affected families",
+  "title": "US agencies name what to fix first: DSA, old DH groups, pairing-based ECC",
+  "text": "A follow-up to the 2 December joint statement, issued 30 December by ODNI, ONCD, NSA, CISA and NIST, supplies the detailed guidance the first statement lacked: DSA, deprecated Diffie-Hellman groups (IKE groups 22, 23 and 24) and pairing-based elliptic-curve cryptography are \"the most vulnerable and should be mitigated immediately\" — via approved cryptography, compensating controls or layered protection — and other prime-field elliptic-curve cryptography (EC DH P-256, EC DSA P-256, Ed25519) should be transitioned quickly. P-384 and P-521 are not flagged.\n\nIt is the first time official guidance in this story names the affected algorithm families. No new deadline is set: the statement urges an accelerated timeline, high-value assets first, NIST's revised algorithm guidelines as the interim step and CNSA 2.0 for national security systems.",
+  "src": {
+   "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+   "name": "CISA (also nsa.gov, CyberScoop, Crypto Briefing)"
   }
  },
  {
