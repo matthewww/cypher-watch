@@ -1,5 +1,5 @@
 window.CATS = { repos: "Repos", ai: "AI models", research: "Research & attacks", policy: "Policy & industry", bitcoin: "BTC" };
-window.TODAY = "2026-12-29T22:14";
+window.TODAY = "2026-12-30T11:54";
 window.EVENTS = window.EVENTS = window.EVENTS = [
  {
   "iso": "1994-04-26",
@@ -5546,6 +5546,40 @@ window.EVENTS = window.EVENTS = window.EVENTS = [
   "src": {
    "url": "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092",
    "name": "Delving Bitcoin"
+  }
+ },
+ {
+  "iso": "2026-12-29",
+  "label": "Tue 29 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 1,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "record 30-day fall deepens; data as of 29 Dec",
+  "title": "Exposed supply holds at 5.44 million BTC, 27.0%",
+  "text": "Glassnode's quantum dashboard counts 5.44 million BTC — 27.0% of supply — behind exposed public keys as of 29 December, unchanged from 28 December, while the record 30-day fall deepens from 1.78 million to 1.79 million BTC, still the largest on record, after 20 December's 5.61 million (27.9%) through 27 December's 5.45 million. A year earlier the count stood at 6.77 million BTC, 33.9%.\n\nThe exposed stock keeps sitting over a structural floor of roughly 1.86 million BTC in outputs that show keys by design, including Satoshi's ~1.1 million in old P2PK. Found by this watch on 30 December.",
+  "src": {
+   "url": "https://quantum.glassnode.com/",
+   "name": "Glassnode quantum dashboard"
+  }
+ },
+ {
+  "iso": "2026-12-30T09:17",
+  "label": "Wed 30 Dec",
+  "cat": "bitcoin",
+  "key": false,
+  "sentiment": "defence",
+  "impact": 2,
+  "future": false,
+  "era": "Since 30 November 2026",
+  "flag": "internal moves 23 & 28 Dec; disclosed 30 Dec",
+  "title": "HashKey completes the first phase of its cold-wallet migration",
+  "text": "HashKey Exchange announces it has completed the first phase of a large-scale cold-wallet migration to cut public-key exposure: about 80,000 ETH and 4,000 BTC moved on 23 December, and a further 4,000 BTC on 28 December — roughly 8,000 BTC in all — starting with its high-balance cold-wallet addresses.\n\nAll on-chain activity was internal and the assets stayed in HashKey's custody; no customer funds left the platform. No algorithms or new address types are named, and further phases are planned per blockchain with no schedule. The Hong Kong-licensed exchange's own figures, disclosed in a PR Newswire release at 04:17 ET on 30 December.",
+  "src": {
+   "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-completes-first-phase-of-cold-wallet-migration-to-prepare-for-post-quantum-threats-302976297.html",
+   "name": "PR Newswire (HashKey Holdings)"
   }
  },
  {
